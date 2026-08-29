@@ -1,6 +1,4 @@
-# Legal Engagement Dataset
-
-## Evaluation Artifacts: Systematic Annotation Dataset (2014–2023)
+# Legal Engagement Annotation Dataset (2014–2023)
 
 This repository contains the research artifacts accompanying our anonymous submission to the 2027 USENIX Security Symposium.
 
