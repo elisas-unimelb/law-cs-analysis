@@ -41,6 +41,6 @@ To facilitate both manual inspection and computational analysis, the dataset is 
 
 ## Notes
 
-This repository contains annotation data and metadata only. The underlying research papers are not redistributed and should be obtained from their original publishers or conference proceedings.
+This repository contains annotation data and metadata only. The underlying research papers are not redistributed.
 
 This repository has been anonymized for double-blind peer review. Author names, institutional affiliations, and other identifying information have been removed where necessary to preserve anonymity during the review process.
