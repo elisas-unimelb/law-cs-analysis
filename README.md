@@ -30,6 +30,9 @@ The dataset is provided in CSV format.
 
 - `Focused50_AuthorLegalBackground.csv`
   - Information regarding any legal education, appointments, or publications among authors of papers included in the 50-paper set.
+ 
+- analysis/conference_trends.py
+  - Python script for reproducing the annual publication trends reported in Figures 1 and F.1 of the paper.
 
 ## Notes
 
