@@ -1,6 +1,6 @@
 # Legal Engagement Annotation Dataset (2014–2023)
 
-This repository contains the research artifacts accompanying our anonymous submission to the 2027 USENIX Security Symposium.
+This repository contains the research artifacts accompanying our submission to the 2027 USENIX Security Symposium.
 
 We provide the dataset and annotations collected as part of our study examining legal engagement in security and privacy research published at five leading security and privacy venues (CCS, NDSS, S&P, USENIX, and PETS) between 2014 and 2023.
 
