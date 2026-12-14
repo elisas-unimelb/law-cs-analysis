@@ -265,7 +265,7 @@ CCS,2016,21,Statistical Deobfuscation of Android Applications.,FALSE,No,No,No
 CCS,2016,22,Slitheen Perfectly Imitated Decoy Routing through Traffic Replacement.,FALSE,No,No,No
 CCS,2016,23,Coverage-based Greybox Fuzzing as Markov Chain.,TRUE,No,No,No
 CCS,2016,24,"Frodo Take off the Ring! Practical, Quantum-Secure Key Exchange from LWE.",TRUE,No,No,No
-CCS,2016,25,áîoÉ”o? Forward Secure Searchable Encryption.,FALSE,No,No,No
+CCS,2016,25,¬á¬îo¬É√ìo? Forward Secure Searchable Encryption.,FALSE,No,No,No
 CCS,2016,26,Function Secret Sharing Improvements and Extensions.,FALSE,No,No,No
 CCS,2016,27,Content Security Problems Evaluating the Effectiveness of Content Security Policy in the Wild.,TRUE,No,No,No
 CCS,2016,28,Measurement and Analysis of Private Key Sharing in the HTTPS Ecosystem.,FALSE,No,No,No
@@ -275,7 +275,7 @@ CCS,2016,31,Transparency Overlays and Applications.,TRUE,No,No,No
 CCS,2016,32,A Systematic Analysis of the Juniper Dual EC Incident.,TRUE,No,No,No
 CCS,2016,33,Host of Troubles Multiple Host Ambiguities in HTTP Implementations.,TRUE,No,No,No
 CCS,2016,34,Error Handling of In-vehicle Networks Makes Them Vulnerable.,TRUE,No,No,No
-CCS,2016,35,É©ÉÕÉ… Functional Lattice Cryptography.,TRUE,No,No,No
+CCS,2016,35,¬É¬©¬É√ç¬É√â Functional Lattice Cryptography.,TRUE,No,No,No
 CCS,2016,36,Differential Privacy as a Mutual Information Constraint.,FALSE,No,No,No
 CCS,2016,37,SandScout Automatic Detection of Flaws in iOS Sandbox Profiles.,TRUE,No,No,No
 CCS,2016,38,Alternative Implementations of Secure Real Numbers.,FALSE,No,No,No
@@ -962,7 +962,7 @@ CCS,2021,26,Fuzzy Message Detection.,FALSE,No,No,No
 CCS,2021,27,An In-Depth Symbolic Security Analysis of the ACME Standard.,FALSE,No,No,No
 CCS,2021,28,RandPiper - Reconfiguration-Friendly Random Beacons with Quadratic Communication.,FALSE,No,No,No
 CCS,2021,29,Side-Channel Attacks on Query-Based Data Anonymization.,FALSE,No,No,No
-CCS,2021,30,É√psolute Efficiently Querying Databases While Providing Differential Privacy.,FALSE,No,No,No
+CCS,2021,30,¬É√Épsolute Efficiently Querying Databases While Providing Differential Privacy.,FALSE,No,No,No
 CCS,2021,31,Secure Multi-party Computation of Differentially Private Heavy Hitters.,TRUE,No,No,No
 CCS,2021,32,Constantine Automatic Side-Channel Resistance Using Efficient Control and Data Flow Linearization.,TRUE,No,No,No
 CCS,2021,33,PARASITE PAssword Recovery Attack against Srp Implementations in ThE wild.,FALSE,No,No,No
@@ -1784,7 +1784,7 @@ NDSS,2017,35,Unleashing Use-Before-Initialization Vulnerabilities in the Linux K
 NDSS,2017,36,BOOMERANG Exploiting the Semantic Gap in Trusted Execution Environments.,FALSE,No,No,No
 NDSS,2017,37,Dachshund Digging for and Securing (Non-)Blinded Constants in JIT Code.,TRUE,No,No,No
 NDSS,2017,38,SilentWhispers Enforcing Security and Privacy in Decentralized Credit Networks.,TRUE,No,No,No
-NDSS,2017,39,HisTorÉ√ Differentially Private and Robust Statistics Collection for Tor.,TRUE,No,No,No
+NDSS,2017,39,HisTor¬É√É Differentially Private and Robust Statistics Collection for Tor.,TRUE,No,No,No
 NDSS,2017,40,MaMaDroid Detecting Android Malware by Building Markov Chains of Behavioral Models.,FALSE,No,No,No
 NDSS,2017,41,Dissecting Tor Bridges A Security Evaluation of their Private and Public Infrastructures.,TRUE,No,No,No
 NDSS,2017,42,Hello from the Other Side SSH over Robust Cache Covert Channels in the Cloud.,FALSE,No,No,No
@@ -2084,7 +2084,7 @@ NDSS,2021,19,Data Poisoning Attacks to Deep Learning Based Recommender Systems.,
 NDSS,2021,20,Practical Blind Membership Inference Attack via Differential Comparisons.,TRUE,Yes,Yes,No
 NDSS,2021,21,TASE Reducing Latency of Symbolic Execution with Transactional Memory.,FALSE,No,No,No
 NDSS,2021,22,Trust the Crowd Wireless Witnessing to Detect Attacks on ADS-B-Based Air-Traffic Surveillance.,TRUE,No,No,No
-NDSS,2021,23,"ÑDÑÄÑrÑuÑÇÑë'Ñy?, Ñ~ÑÄ ÑÅÑÇÑÄÑrÑuÑÇÑë'Ñy? SFI safety for native-compiled Wasm.",TRUE,No,No,No
+NDSS,2021,23,"¬ÑD¬Ñ¬Ä¬Ñr¬Ñu¬Ñ¬Ç¬Ñ¬ë'¬Ñy?, ¬Ñ~¬Ñ¬Ä ¬Ñ¬Å¬Ñ¬Ç¬Ñ¬Ä¬Ñr¬Ñu¬Ñ¬Ç¬Ñ¬ë'¬Ñy? SFI safety for native-compiled Wasm.",TRUE,No,No,No
 NDSS,2021,24,WINNIE  Fuzzing Windows Applications with Harness Synthesis and Fast Cloning.,FALSE,No,No,No
 NDSS,2021,25,To Err.Is Human Characterizing the Threat of Unintended URLs in Social Media.,TRUE,No,No,No
 NDSS,2021,26,Awakening the Web's Sleeper Agents Misusing Service Workers for Privacy Leakage.,FALSE,No,No,No
@@ -2334,11 +2334,11 @@ PETS,2014,5,Social Status and the Demand for Security and Privacy,TRUE,No,No,No
 PETS,2014,6,C3P Context-Aware Crowdsourced Cloud Privacy,TRUE,No,No,No
 PETS,2014,7,Forward-Secure Distributed Encryption,FALSE,No,No,No
 PETS,2014,8,I Know Why You Went to the Clinic Risks and Realization of HTTPS Traffic Analysis,TRUE,No,No,No
-PETS,2014,9,I Know What YouÅfre Buying Privacy Breaches on eBay,TRUE,Yes,No,No
+PETS,2014,9,I Know What You¬Åfre Buying Privacy Breaches on eBay,TRUE,Yes,No,No
 PETS,2014,10,Quantifying the Effect of Co-location Information on Location Privacy,FALSE,No,No,No
 PETS,2014,11,Do Dummies Pay Off Limits of Dummy Traffic Protection in Anonymous Communications,FALSE,No,No,No
 PETS,2014,12,Exploiting Delay Patterns for User IPs Identification in Cellular Networks,TRUE,No,No,No
-PETS,2014,13,Why DoesnÅft Jane Protect Her Privacy,TRUE,No,No,No
+PETS,2014,13,Why Doesn¬Åft Jane Protect Her Privacy,TRUE,No,No,No
 PETS,2014,14,Measuring Freenet in the Wild Censorship-Resilience under Observation,TRUE,Yes,No,No
 PETS,2014,15,Dovetail Stronger Anonymity in Next-Generation Internet Routing,TRUE,No,No,No
 PETS,2014,16,Spoiled Onions Exposing Malicious Tor Exit Relays,TRUE,No,No,No
@@ -2363,7 +2363,7 @@ PETS,2015,18,Accountable Metadata-Hiding Escrow A Group Signature Case Study,TRU
 PETS,2015,19,Optimal Rate Private Information Retrieval from Homomorphic Encryption,FALSE,No,No,No
 PETS,2015,20,Secure and scalable match overcoming the universal circuit bottleneck using group programs,FALSE,No,No,No
 PETS,2015,21,Substring-Searchable Symmetric Encryption,FALSE,No,No,No
-PETS,2015,22,An Automated Approach for Complementing Ad BlockersÅf Blacklists,FALSE,No,No,No
+PETS,2015,22,An Automated Approach for Complementing Ad Blockers¬Åf Blacklists,FALSE,No,No,No
 PETS,2015,23,Privacy Games Optimal User-Centric Data Obfuscation,FALSE,No,No,No
 PETS,2016,1,Fingerprinting Mobile Devices Using Personalized Configurations,TRUE,No,No,No
 PETS,2016,2,Are You Sure You Want to Contact Us Quantifying the Leakage of PII via Website Contact Forms,TRUE,No,No,No
@@ -2371,11 +2371,11 @@ PETS,2016,3,Automobile Driver Fingerprinting,TRUE,Yes,Yes,No
 PETS,2016,4,Isolating Graphical Failure-Inducing Input for Privacy Protection in Error Reporting Systems,FALSE,No,No,No
 PETS,2016,5,Scalable and Anonymous Group Communication with MTor,TRUE,No,No,No
 PETS,2016,6,Your Choice MATor(s),FALSE,No,No,No
-PETS,2016,7,Towards a Model on the Factors Influencing Social App UsersÅf Valuation of Interdependent Privacy,TRUE,No,No,No
+PETS,2016,7,Towards a Model on the Factors Influencing Social App Users¬Åf Valuation of Interdependent Privacy,TRUE,No,No,No
 PETS,2016,8,Efficient Server-Aided 2PC for Mobile Phones,FALSE,No,No,No
 PETS,2016,9,Towards Mining Latent Client Identifiers from Network Traffic,TRUE,No,No,No
 PETS,2016,10,Riffle,TRUE,No,No,No
-PETS,2016,11,(Do Not) Track Me Sometimes UsersÅf Contextual Preferences for Web Tracking,TRUE,No,No,No
+PETS,2016,11,(Do Not) Track Me Sometimes Users¬Åf Contextual Preferences for Web Tracking,TRUE,No,No,No
 PETS,2016,12,XPIR  Private Information Retrieval for Everyone,TRUE,No,No,No
 PETS,2016,13,Mailet Instant Social Networking under Censorship,TRUE,No,No,No
 PETS,2016,14,Linking Health Records for Federated Query Processing,TRUE,Yes,Yes,No
@@ -2383,11 +2383,11 @@ PETS,2016,15,Beeswax a platform for private web apps,TRUE,No,No,No
 PETS,2016,16,Building a RAPPOR with the Unknown Privacy-Preserving Learning of Associations and Data Dictionaries,FALSE,No,No,No
 PETS,2016,17,Black-Box Accumulation Collecting Incentives in a Privacy-Preserving Way,FALSE,No,No,No
 PETS,2016,18,Crowdsourcing for Context Regarding Privacy in Beacon Encounters via Contextual Integrity,TRUE,No,No,No
-PETS,2016,19,SoK Privacy on Mobile Devices ? ItÅfs Complicated,TRUE,No,No,No
+PETS,2016,19,SoK Privacy on Mobile Devices ? It¬Åfs Complicated,TRUE,No,No,No
 PETS,2016,20,Students and Taxes a Privacy-Preserving Study Using Secure Computation,TRUE,Yes,No,No
-PETS,2016,21,DonÅft Interrupt Me While I Type Inferring Text Entered Through Gesture Typing on Android Keyboards,FALSE,No,No,No
+PETS,2016,21,Don¬Åft Interrupt Me While I Type Inferring Text Entered Through Gesture Typing on Android Keyboards,FALSE,No,No,No
 PETS,2016,22,"Blogs, Twitter Feeds, and Reddit Comments Cross-domain Authorship Attribution",TRUE,No,No,No
-PETS,2016,23,Flying Eyes and Hidden Controllers A Qualitative Study of PeopleÅfs Privacy Perceptions of Civilian Drones in The US,TRUE,Yes,No,No
+PETS,2016,23,Flying Eyes and Hidden Controllers A Qualitative Study of People¬Åfs Privacy Perceptions of Civilian Drones in The US,TRUE,Yes,No,No
 PETS,2016,24,Access Denied! Contrasting Data Access in the United States and Ireland,TRUE,Yes,No,No
 PETS,2016,25,CovertCast,FALSE,No,No,No
 PETS,2016,26,Salmon Robust Proxy Distribution for Censorship Circumvention,TRUE,No,No,No
@@ -2441,7 +2441,7 @@ PETS,2017,22,Wiretapping End-to-End Encrypted VoIP Calls Real-World Attacks on Z
 PETS,2017,23,Privacy-Preserving Computation with Trusted Computing via Scramble-then-Compute,FALSE,No,No,No
 PETS,2017,24,SeaGlass Enabling City-Wide IMSI-Catcher Detection,TRUE,Yes,No,No
 PETS,2017,25,"Hardening Stratum, the Bitcoin Pool Mining Protocol",TRUE,Yes,Yes,No
-PETS,2017,26,Why canÅft users choose their identity providers on the web,TRUE,No,No,No
+PETS,2017,26,Why can¬Åft users choose their identity providers on the web,TRUE,No,No,No
 PETS,2017,27,A Usability Evaluation of Tor Launcher,TRUE,No,No,No
 PETS,2017,28,PathShuffle Credit Mixing and Anonymous Payments for Ripple,TRUE,No,No,No
 PETS,2017,29,Detecting Anti Ad-blockers in the Wild,TRUE,No,No,No
@@ -2452,7 +2452,7 @@ PETS,2017,33,DeltaShaper Enabling Unobservable Censorship-resistant TCP Tunnelin
 PETS,2017,34,Preprocessing Based Verification of Multiparty Protocols with Honest Majority,TRUE,No,No,No
 PETS,2017,35,Location Privacy for Rank-based Geo-Query Systems,TRUE,No,No,No
 PETS,2017,36,Why Privacy Is All But Forgotten,TRUE,No,No,No
-PETS,2017,37,"To Permit or Not to Permit, That is the Usability Question Crowdsourcing Mobile AppsÅf Privacy Permission Settings",TRUE,No,No,No
+PETS,2017,37,"To Permit or Not to Permit, That is the Usability Question Crowdsourcing Mobile Apps¬Åf Privacy Permission Settings",TRUE,No,No,No
 PETS,2017,38,Expectation-Maximization Tensor Factorization for Practical Location Privacy Attacks,FALSE,No,No,No
 PETS,2017,39,What Does The Crowd Say About You Evaluating Aggregation-based Location Privacy,FALSE,No,No,No
 PETS,2017,40,Private Set Intersection for Unequal Set Sizes with Mobile Applications,FALSE,No,No,No
@@ -2481,11 +2481,11 @@ PETS,2018,10,Cracking ShadowCrypt Exploring the Limitations of Secure IO Systems
 PETS,2018,11,Functional Credentials,FALSE,No,No,No
 PETS,2018,12,Onion-AE Foundations of Nested Encryption,FALSE,No,No,No
 PETS,2018,13,Mo?bius Trustless Tumbling for Transaction Privacy,FALSE,No,No,No
-PETS,2018,14,Touch and YouÅfre Trapp(ck)ed Quantifying the Uniqueness of Touch Gestures for Tracking,TRUE,No,No,No
+PETS,2018,14,Touch and You¬Åfre Trapp(ck)ed Quantifying the Uniqueness of Touch Gestures for Tracking,TRUE,No,No,No
 PETS,2018,15,Quantifying Privacy Loss of Human Mobility Graph Topology,FALSE,No,No,No
 PETS,2018,16,Tempest Temporal Dynamics in Anonymity Systems,TRUE,No,No,No
 PETS,2018,17,Secure asymmetry and deployability for decoy routing systems,TRUE,No,No,No
-PETS,2018,18,ÅgWonÅft Somebody Think of the ChildrenÅh Examining COPPA Compliance at Scale,TRUE,Yes,Yes,Yes
+PETS,2018,18,¬ÅgWon¬Åft Somebody Think of the Children¬Åh Examining COPPA Compliance at Scale,TRUE,Yes,Yes,Yes
 PETS,2018,19,Toward Distribution Estimation under Local Differential Privacy with Small Samples,TRUE,No,No,No
 PETS,2018,20,Undermining Privacy in the Aircraft Communications Addressing and Reporting System (ACARS),TRUE,Yes,No,No
 PETS,2018,21,Privacy-preserving Machine Learning as a Service,FALSE,No,No,No
@@ -2514,7 +2514,7 @@ PETS,2019,8,PD-DM An efficient locality-preserving block device mapper with plau
 PETS,2019,9,Hardware-Supported ORAM in Effect Practical Oblivious Search and Update on Very Large Dataset,TRUE,No,No,No
 PETS,2019,10,Choosing Epsilon for Privacy as a Service,TRUE,No,No,No
 PETS,2019,11,Lethe Conceal Content Deletion from Persistent Observers,TRUE,Yes,Yes,Yes
-PETS,2019,12,Investigating sources of PII used in FacebookÅfs targeted advertising,TRUE,No,No,No
+PETS,2019,12,Investigating sources of PII used in Facebook¬Åfs targeted advertising,TRUE,No,No,No
 PETS,2019,13,Breach-Resistant Structured Encryption,FALSE,No,No,No
 PETS,2019,14,Private Evaluation of Decision Trees using Sublinear Cost,FALSE,No,No,No
 PETS,2019,15,The (Co-)Location Sharing Game,TRUE,Yes,No,No
@@ -2545,7 +2545,7 @@ PETS,2019,39,"p1-FP Extraction, Classification, and Prediction of Website Finger
 PETS,2019,40,Snapdoc Authenticated snapshots with history privacy in peer-to-peer collaborative editing,TRUE,No,No,No
 PETS,2019,41,Investigating Statistical Privacy Frameworks from the Perspective of Hypothesis Testing,FALSE,No,No,No
 PETS,2019,42,A QUIC Look at Web Tracking,FALSE,No,No,No
-PETS,2019,43,Investigating PeopleÅfs Privacy Risk Perception,TRUE,Yes,Yes,No
+PETS,2019,43,Investigating People¬Åfs Privacy Risk Perception,TRUE,Yes,Yes,No
 PETS,2019,44,ScrambleDB Oblivious (Chameleon) Pseudonymization-as-a-Service,TRUE,Yes,No,No
 PETS,2019,45,Improved Differentially Private Analysis of Variance,FALSE,No,No,No
 PETS,2019,46,ConsenSGX Scaling Anonymous Communications Networks with Trusted Execution Environments,TRUE,No,No,No
@@ -2554,16 +2554,16 @@ PETS,2019,48,StealthDB a Scalable Encrypted Database with Full SQL Query Support
 PETS,2019,49,"Git Blame Who Stylistic Authorship Attribution of Small, Incomplete Source Code Fragments",FALSE,No,No,No
 PETS,2019,50,Cryptography for #MeToo,TRUE,No,No,No
 PETS,2019,51,Reducing Metadata Leakage from Encrypted Files and Communication with PURBs,FALSE,No,No,No
-PETS,2019,52,Handoff All Your Privacy ? A Review of AppleÅfs Bluetooth Low Energy Continuity Protocol,FALSE,No,No,No
+PETS,2019,52,Handoff All Your Privacy ? A Review of Apple¬Åfs Bluetooth Low Energy Continuity Protocol,FALSE,No,No,No
 PETS,2019,53,A Girl Has No Name Automated Authorship Obfuscation using Mutant-X,TRUE,No,No,No
 PETS,2019,54,#DontTweetThis Scoring Private Information in Social Networks,FALSE,No,No,No
 PETS,2019,55,TOPPool Time-aware Optimized Privacy-Preserving Ridesharing,TRUE,Yes,No,No
 PETS,2019,56,A Bit More Than a Bit Is More Than a Bit Better,TRUE,No,No,No
 PETS,2019,57,Security-Efficiency Tradeoffs in Searchable Encryption,FALSE,No,No,No
-PETS,2019,58,ÅgBecause... I was told... so muchÅh Linguistic Indicators of Mental Health Status on Twitter,TRUE,No,No,No
+PETS,2019,58,¬ÅgBecause... I was told... so much¬Åh Linguistic Indicators of Mental Health Status on Twitter,TRUE,No,No,No
 PETS,2019,59,No Place to Hide Inadvertent Location Privacy Leaks on Twitter,FALSE,No,No,No
 PETS,2019,60,The privacy of the TLS 1.3 protocol,TRUE,No,No,No
-PETS,2019,61,ÅgWhat ifÅh Predicting Individual UsersÅf Smart Home Privacy Preferences and Their Changes,TRUE,Yes,No,No
+PETS,2019,61,¬ÅgWhat if¬Åh Predicting Individual Users¬Åf Smart Home Privacy Preferences and Their Changes,TRUE,Yes,No,No
 PETS,2019,62,Monte Carlo and Reconstruction Membership Inference Attacks against Generative Models,TRUE,Yes,Yes,No
 PETS,2019,63,Privacy Attitudes of Smart Speaker Users,TRUE,Yes,No,No
 PETS,2019,64,Guard Placement Attacks on Path Selection Algorithms for Tor,TRUE,No,No,No
@@ -2576,7 +2576,7 @@ PETS,2020,4,Inferring Tracker-Advertiser Relationships in the Online Advertising
 PETS,2020,5,Emotional and Practical Considerations Towards the Adoption and Abandonment of VPNs as a Privacy-Enhancing Technology,TRUE,Yes,No,No
 PETS,2020,6,Not All Attributes are Created Equal dX -Private Mechanisms for Linear Queries,TRUE,No,No,No
 PETS,2020,7,Protecting the 4G and 5G Cellular Paging Protocols against Security and Privacy Attacks,TRUE,No,No,No
-PETS,2020,8,Pets without PETs on pet ownersÅf under-estimation of privacy concerns in pet wearables,TRUE,Yes,No,No
+PETS,2020,8,Pets without PETs on pet owners¬Åf under-estimation of privacy concerns in pet wearables,TRUE,Yes,No,No
 PETS,2020,9,Black-Box Wallets Fast Anonymous Two-Way Payments for Constrained Devices,TRUE,No,No,No
 PETS,2020,10,The Best of Both Worlds Mitigating Trade-offs Between Accuracy and User Burden in Capturing Mobile App Privacy Preferences,TRUE,Yes,No,No
 PETS,2020,11,SqORAM Read-Optimized Sequential Write-Only Oblivious RAM,FALSE,No,No,No
@@ -2607,9 +2607,9 @@ PETS,2020,35,"Multiple Purposes, Multiple Problems A User Study of Consent Dialo
 PETS,2020,36,Missed by Filter Lists Detecting Unknown Third-Party Trackers with Invisible Pixels,TRUE,No,No,No
 PETS,2020,37,"A Tale of Two Trees One Writes, and Other Reads",FALSE,No,No,No
 PETS,2020,38,Identifying Influential Spreaders in a Social Network (While Preserving Privacy),TRUE,No,No,No
-PETS,2020,39,Long-Term Observation on Browser Fingerprinting UsersÅf Trackability and Perspective,FALSE,No,No,No
+PETS,2020,39,Long-Term Observation on Browser Fingerprinting Users¬Åf Trackability and Perspective,FALSE,No,No,No
 PETS,2020,40,Tik-Tok The Utility of Packet Timing in Website Fingerprinting Attacks,FALSE,No,No,No
-PETS,2020,41,Multi-É‘ Identifying Multiple Authors from Source Code Files,FALSE,No,No,No
+PETS,2020,41,Multi-¬É√î Identifying Multiple Authors from Source Code Files,FALSE,No,No,No
 PETS,2020,42,Secure k-ish Nearest Neighbors Classifier,TRUE,Yes,No,No
 PETS,2020,43,P4TC?Provably-Secure yet Practical Privacy-Preserving Toll Collection,TRUE,No,No,No
 PETS,2020,44,Differentially-Private Multi-Party Sketching for Large-Scale Statistics,FALSE,No,No,No
@@ -2661,19 +2661,19 @@ PETS,2021,10,Falcon Honest-Majority Maliciously Secure Framework for Private Dee
 PETS,2021,11,The Audio Auditor User-Level Membership Inference in Internet of Things Voice Services,TRUE,Yes,Yes,No
 PETS,2021,12,SoK Managing Longitudinal Privacy of Publicly Shared Personal Online Data,TRUE,Yes,Yes,No
 PETS,2021,13,Privacy-Preserving Multiple Tensor Factorization for Synthesizing Large-Scale Location Traces with Cluster-Specific Features,FALSE,No,No,No
-PETS,2021,14,ÅgWarn ThemÅh or ÅgJust Block ThemÅh Investigating Privacy Concerns Among Older and Working Age Adults,TRUE,No,No,No
+PETS,2021,14,¬ÅgWarn Them¬Åh or ¬ÅgJust Block Them¬Åh Investigating Privacy Concerns Among Older and Working Age Adults,TRUE,No,No,No
 PETS,2021,15,Website Fingerprinting in the Age of QUIC,FALSE,No,No,No
 PETS,2021,16,EL PASSO Efficient and Lightweight Privacy-preserving Single Sign On,TRUE,Yes,No,No
 PETS,2021,17,Automated Extraction and Presentation of Data Practices in Privacy Policies,TRUE,Yes,No,No
 PETS,2021,18,Efficient homomorphic evaluation of k-NN classifiers,TRUE,Yes,No,No
 PETS,2021,19,Defending Against Microphone-Based Attacks with Personalized Noise,TRUE,No,No,No
-PETS,2021,20,Holes in the Geofence Privacy Vulnerabilities in ÅgSmartÅh DNS Services,TRUE,Yes,No,No
+PETS,2021,20,Holes in the Geofence Privacy Vulnerabilities in ¬ÅgSmart¬Åh DNS Services,TRUE,Yes,No,No
 PETS,2021,21,Too Close for Comfort Morasses of (Anti-) Censorship in the Era of CDNs,TRUE,No,No,No
 PETS,2021,22,Privacy-Preserving & Incrementally-Deployable Support for Certificate Transparency in Tor,FALSE,No,No,No
 PETS,2021,23,"DyPS Dynamic, Private and Secure GWAS",TRUE,Yes,No,No
-PETS,2021,24,Validity and Reliability of the Scale Internet UsersÅf Information Privacy Concerns (IUIPC),TRUE,No,No,No
+PETS,2021,24,Validity and Reliability of the Scale Internet Users¬Åf Information Privacy Concerns (IUIPC),TRUE,No,No,No
 PETS,2021,25,A Calculus of Tracking Theory and Practice,TRUE,Yes,Yes,No
-PETS,2021,26,ÅgDid you know this camera tracks your moodÅh Understanding Privacy Expectations and Preferences in the Age of Video Analytics,TRUE,Yes,No,No
+PETS,2021,26,¬ÅgDid you know this camera tracks your mood¬Åh Understanding Privacy Expectations and Preferences in the Age of Video Analytics,TRUE,Yes,No,No
 PETS,2021,27,GANDaLF GAN for Data-Limited Fingerprinting,FALSE,No,No,No
 PETS,2021,28,Scalable Privacy-Preserving Distributed Learning,TRUE,Yes,Yes,No
 PETS,2021,29,Revisiting Membership Inference Under Realistic Assumptions,FALSE,No,No,No
@@ -2689,7 +2689,7 @@ PETS,2021,38,privGAN Protecting GANs from membership inference attacks at low co
 PETS,2021,39,Three Years Later A Study of MAC Address Randomization In Mobile Devices And When It Succeeds,TRUE,No,No,No
 PETS,2021,40,SoK Privacy-Preserving Collaborative Tree-based Model Learning,TRUE,Yes,No,No
 PETS,2021,41,FoggySight A Scheme for Facial Lookup Privacy,TRUE,No,No,No
-PETS,2021,42,Who Can Find My Devices Security and Privacy of AppleÅfs Crowd-Sourced Bluetooth Location Tracking System,TRUE,No,No,No
+PETS,2021,42,Who Can Find My Devices Security and Privacy of Apple¬Åfs Crowd-Sourced Bluetooth Location Tracking System,TRUE,No,No,No
 PETS,2021,43,Faster homomorphic comparison operations for BGV and BFV,FALSE,No,No,No
 PETS,2021,44,Foundations of Ring Sampling,TRUE,No,No,No
 PETS,2021,45,Fast Privacy-Preserving Punch Cards,TRUE,No,No,No
@@ -2703,14 +2703,14 @@ PETS,2021,52,A First Look at Private Communications in Video Games using Visual 
 PETS,2021,53,ML-CB Machine Learning Canvas Block,TRUE,No,No,No
 PETS,2021,54,ZKSENSE A Friction-less Privacy-Preserving Human Attestation Mechanism for Mobile Devices,TRUE,No,No,No
 PETS,2021,55,You May Also Like... Privacy Recommendation Systems Meet PIR,FALSE,No,No,No
-PETS,2021,56,ÅgI would have to evaluate their objectionsÅh Privacy tensions between smart home device owners and incidental users,TRUE,No,No,No
+PETS,2021,56,¬ÅgI would have to evaluate their objections¬Åh Privacy tensions between smart home device owners and incidental users,TRUE,No,No,No
 PETS,2021,57,HashWires Hyperefficient Credential-Based Range Proofs,TRUE,No,No,No
 PETS,2021,58,Less is More A privacy-respecting Android malware classifier using federated learning,FALSE,No,No,No
-PETS,2021,59,Private Stream Aggregation with Labels in the Standard ModelÅı,FALSE,No,No,No
+PETS,2021,59,Private Stream Aggregation with Labels in the Standard Model¬Å√µ,FALSE,No,No,No
 PETS,2021,60,SoK Privacy-Preserving Computation Techniques for Deep Learning,TRUE,Yes,No,No
 PETS,2021,61,DPlis Boosting Utility of Differentially Private Deep Learning via Randomized Smoothing,FALSE,No,No,No
 PETS,2021,62,LogPicker Strengthening Certificate Transparency Against Covert Adversaries,TRUE,No,No,No
-PETS,2021,63,"ÅgWe, three brothers have always known everything of each otherÅh A Cross-cultural Study of Sharing Digital Devices and Online Accounts",TRUE,Yes,No,No
+PETS,2021,63,"¬ÅgWe, three brothers have always known everything of each other¬Åh A Cross-cultural Study of Sharing Digital Devices and Online Accounts",TRUE,Yes,No,No
 PETS,2021,64,SoK Efficient Privacy-preserving Clustering,TRUE,Yes,No,No
 PETS,2021,65,"Privacy Preference Signals Past, Present and Future",TRUE,Yes,No,No
 PETS,2021,66,SwapCT Swap Confidential Transactions for Privacy-Preserving Multi-Token Exchanges,FALSE,No,No,No
@@ -2731,13 +2731,13 @@ PETS,2021,80,"Privacy-Preserving Approximate k-Nearest-Neighbors Search that Hid
 PETS,2021,81,Oblivious DNS over HTTPS (ODoH) A Practical Privacy Enhancement to DNS,TRUE,Yes,No,No
 PETS,2022,1,Personal information inference from voice recordings User awareness and privacy concerns,TRUE,Yes,Yes,Yes
 PETS,2022,2,Forward and Backward-Secure Range-Searchable Symmetric Encryption,FALSE,No,No,No
-PETS,2022,3,"(, É¬)-Indistinguishable Mixing for Cryptocurrencies",FALSE,No,No,No
+PETS,2022,3,"(, ¬É√Ç)-Indistinguishable Mixing for Cryptocurrencies",FALSE,No,No,No
 PETS,2022,4,MLEFlow Learning from History to Improve Load Balancing in Tor,FALSE,No,No,No
 PETS,2022,5,How Can and Would People Protect From Online Tracking,TRUE,Yes,Yes,No
 PETS,2022,6,Towards Improving Code Stylometry Analysis in Underground Forums,TRUE,No,No,No
 PETS,2022,7,Ulixes Facial Recognition Privacy with Adversarial Machine Learning,TRUE,Yes,No,No
-PETS,2022,8,If This Context Then That Concern Exploring usersÅf concerns with IFTTT applets,TRUE,No,No,No
-PETS,2022,9,User Perceptions of GmailÅfs Confidential Mode,TRUE,No,No,No
+PETS,2022,8,If This Context Then That Concern Exploring users¬Åf concerns with IFTTT applets,TRUE,No,No,No
+PETS,2022,9,User Perceptions of Gmail¬Åfs Confidential Mode,TRUE,No,No,No
 PETS,2022,10,"Toward Uncensorable, Anonymous and Private Access Over Satoshi Blockchains",TRUE,No,No,No
 PETS,2022,11,OmniCrawl Comprehensive Measurement of Web Tracking With Real Desktop and Mobile Browsers,TRUE,No,No,No
 PETS,2022,12,Making the Most of Parallel Composition in Differential Privacy,FALSE,No,No,No
@@ -2749,11 +2749,11 @@ PETS,2022,17,Circuit-PSI With Linear Complexity via Relaxed Batch OPPRF,FALSE,No
 PETS,2022,18,"Multiparty Reach and Frequency Histogram Private, Secure, and Practical",FALSE,No,No,No
 PETS,2022,19,Polymath Low-Latency MPC via Secure Polynomial Evaluations and Its Applications,TRUE,No,No,No
 PETS,2022,20,Privacy-preserving FairSwap Fairness and privacy interplay,TRUE,No,No,No
-PETS,2022,21,"If You Like Me, Please DonÅft ÅgLikeÅh Me Inferring Vendor Bitcoin Addresses From Positive Reviews",TRUE,Yes,No,No
+PETS,2022,21,"If You Like Me, Please Don¬Åft ¬ÅgLike¬Åh Me Inferring Vendor Bitcoin Addresses From Positive Reviews",TRUE,Yes,No,No
 PETS,2022,22,Disparate Vulnerability to Membership Inference Attacks,TRUE,Yes,Yes,Yes
 PETS,2022,23,Privacy-Preserving High-dimensional Data Collection with Federated Generative Autoencoder,FALSE,No,No,No
 PETS,2022,24,Masking Feedforward Neural Networks Against Power Analysis Attacks,TRUE,No,No,No
-PETS,2022,25,From ÅgOnion Not FoundÅh to Guard Discovery,TRUE,No,No,No
+PETS,2022,25,From ¬ÅgOnion Not Found¬Åh to Guard Discovery,TRUE,No,No,No
 PETS,2022,26,Polaris Transparent Succinct Zero-Knowledge Arguments for R1CS with Efficient Verifier,FALSE,No,No,No
 PETS,2022,27,DataProVe Fully Automated Conformance Verification Between Data Protection Policies and System Architectures,TRUE,Yes,No,No
 PETS,2022,28,SoK Cryptographic Confidentiality of Data on Mobile Devices,TRUE,Yes,No,No
@@ -2762,8 +2762,8 @@ PETS,2022,30,The Effectiveness of Adaptation Methods in Improving User Engagemen
 PETS,2022,31,Are iPhones Really Better for Privacy A Comparative Study of iOS and Android Apps,TRUE,Yes,No,No
 PETS,2022,32,Building a Privacy-Preserving Smart Camera System,TRUE,Yes,No,No
 PETS,2022,33,CoverDrop Blowing the Whistle Through A News App,TRUE,No,No,No
-PETS,2022,34,EmployeesÅf privacy perceptions exploring the dimensionality and antecedents of personal data sensitivity and willingness to disclose,TRUE,Yes,No,No
-PETS,2022,35,Revisiting Identification Issues in GDPR ÅeRight Of AccessÅf Policies A Technical and Longitudinal Analysis,TRUE,Yes,Yes,No
+PETS,2022,34,Employees¬Åf privacy perceptions exploring the dimensionality and antecedents of personal data sensitivity and willingness to disclose,TRUE,Yes,No,No
+PETS,2022,35,Revisiting Identification Issues in GDPR ¬ÅeRight Of Access¬Åf Policies A Technical and Longitudinal Analysis,TRUE,Yes,Yes,No
 PETS,2022,36,Understanding Privacy-Related Advice on Stack Overflow,TRUE,Yes,Yes,No
 PETS,2022,37,SoK Plausibly Deniable Storage,TRUE,No,No,No
 PETS,2022,38,Increasing Adoption of Tor Browser Using Informational and Planning Nudges,TRUE,Yes,No,No
@@ -2772,7 +2772,7 @@ PETS,2022,40,Privacy-preserving training of tree ensembles over continuous data,
 PETS,2022,41,User-Level Label Leakage from Gradients in Federated Learning,TRUE,Yes,No,No
 PETS,2022,42,Understanding Utility and Privacy of Demographic Data in Education Technology by Causal Analysis and Adversarial-Censoring,TRUE,Yes,No,No
 PETS,2022,43,Comprehensive Analysis of Privacy Leakage in Vertical Federated Learning During Prediction,FALSE,No,No,No
-PETS,2022,44,Checking WebsitesÅf GDPR Consent Compliance for Marketing Emails,TRUE,Yes,No,No
+PETS,2022,44,Checking Websites¬Åf GDPR Consent Compliance for Marketing Emails,TRUE,Yes,No,No
 PETS,2022,45,Efficient Set Membership Proofs using MPC-in-the-Head,FALSE,No,No,No
 PETS,2022,46,Privacy-Preserving Positioning in Wi-Fi Fine Timing Measurement,TRUE,No,No,No
 PETS,2022,47,RegulaTor A Straightforward Website Fingerprinting Defense,TRUE,No,No,No
@@ -2786,16 +2786,16 @@ PETS,2022,54,FP-Radar Longitudinal Measurement and Early Detection of Browser Fi
 PETS,2022,55,Analyzing the Feasibility and Generalizability of Fingerprinting Internet of Things Devices,FALSE,No,No,No
 PETS,2022,56,Visualizing Privacy-Utility Trade-Offs in Differentially Private Data Releases,TRUE,No,No,No
 PETS,2022,57,A Multi-Region Investigation of the Perceptions and Use of Smart Home Devices,TRUE,Yes,Yes,No
-PETS,2022,58,Charting App DevelopersÅf Journey Through Privacy Regulation Features in Ad Networks,TRUE,Yes,Yes,Yes
-PETS,2022,59,ÅgAll apps do thisÅh Comparing Privacy Concerns Towards Privacy Tools and Non-Privacy Tools for Social Media Content,TRUE,Yes,No,No
+PETS,2022,58,Charting App Developers¬Åf Journey Through Privacy Regulation Features in Ad Networks,TRUE,Yes,Yes,Yes
+PETS,2022,59,¬ÅgAll apps do this¬Åh Comparing Privacy Concerns Towards Privacy Tools and Non-Privacy Tools for Social Media Content,TRUE,Yes,No,No
 PETS,2022,60,"My Cookie is a phoenix detection, measurement, and lawfulness of cookie respawning with browser fingerprinting",TRUE,Yes,Yes,No
 PETS,2022,61,Exploring the Privacy Concerns of Bystanders in Smart Homes from the Perspectives of Both Owners and Bystanders,TRUE,Yes,No,No
 PETS,2022,62,Adversarial Images Against Super-Resolution Convolutional Neural Networks for Free,FALSE,No,No,No
 PETS,2022,63,Integrating Privacy into the Electric Vehicle Charging Architecture,TRUE,Yes,No,No
-PETS,2022,64,ÅgIt Feels Like Whack-a-moleÅh User Experiences of Data Removal from People Search Websites,TRUE,Yes,No,No
+PETS,2022,64,¬ÅgIt Feels Like Whack-a-mole¬Åh User Experiences of Data Removal from People Search Websites,TRUE,Yes,No,No
 PETS,2022,65,Learning to Behave Improving Covert Channel Security with Behavior-Based Designs,TRUE,No,No,No
 PETS,2022,66,I know what you did on Venmo Discovering privacy leaks in mobile social payments,TRUE,Yes,Yes,No
-PETS,2022,67,Privacy accounting É√conomics Improving differential privacy composition via a posteriori bounds,FALSE,No,No,No
+PETS,2022,67,Privacy accounting ¬É√Économics Improving differential privacy composition via a posteriori bounds,FALSE,No,No,No
 PETS,2022,68,Moby A Blackout-Resistant Anonymity Network for Mobile Devices,FALSE,No,No,No
 PETS,2022,69,Athena Probabilistic Verification of Machine Unlearning,TRUE,Yes,No,No
 PETS,2022,70,Fully Secure PSI via MPC-in-the-Head,FALSE,No,No,No
@@ -2803,7 +2803,7 @@ PETS,2022,71,Trace Oddity Methodologies for Data-Driven Traffic Analysis on Tor,
 PETS,2022,72,SoK SCT Auditing in Certificate Transparency,FALSE,No,No,No
 PETS,2022,73,In Search of Lost Utility Private Location Data,FALSE,No,No,No
 PETS,2022,74,Are You Really Muted A Privacy Analysis of Mute Buttons in Video Conferencing Apps,TRUE,Yes,Yes,No
-PETS,2022,75,ÅgWe may share the number of diaper changesÅh A Privacy and Security Analysis of Mobile Child Care Applications,TRUE,Yes,Yes,Yes
+PETS,2022,75,¬ÅgWe may share the number of diaper changes¬Åh A Privacy and Security Analysis of Mobile Child Care Applications,TRUE,Yes,Yes,Yes
 PETS,2022,76,"Deletion inference, reconstruction, and compliance in machine (un)learning",TRUE,Yes,Yes,No
 PETS,2022,77,Leave No Data Behind ? Empirical Insights into Data Erasure from Online Services,TRUE,Yes,No,No
 PETS,2022,78,Mixnet optimization methods,FALSE,No,No,No
@@ -2839,7 +2839,7 @@ PETS,2022,107,Investigating GDPR Fines in the Light of Data Flows,TRUE,Yes,No,No
 PETS,2022,108,Machine Learning with Differentially Private Labels Mechanisms and Frameworks,FALSE,No,No,No
 PETS,2022,109,Pika Secure Computation using Function Secret Sharing over Rings,FALSE,No,No,No
 PETS,2022,110,"Flexible and scalable privacy assessment for very large datasets, with an application to official governmental microdata",TRUE,Yes,Yes,No
-PETS,2022,111,ÅgYou offer privacy like you offer teaÅh Investigating Mechanisms for Improving Guest Privacy in IoT-Equipped Households,TRUE,Yes,No,No
+PETS,2022,111,¬ÅgYou offer privacy like you offer tea¬Åh Investigating Mechanisms for Improving Guest Privacy in IoT-Equipped Households,TRUE,Yes,No,No
 PETS,2022,112,Effects of Privacy Permissions on User Choices in Voice Assistant App Stores,TRUE,No,No,No
 PETS,2022,113,"Collection, usage and privacy of mobility data in the enterprise and public administrations",TRUE,Yes,No,No
 PETS,2022,114,Ctrl-Shift How Privacy Sentiment Changed from 2019 to 2021,TRUE,Yes,No,No
@@ -2898,7 +2898,7 @@ PETS,2023,38,Result-pattern-hiding Conjunctive Searchable Symmetric Encryption w
 PETS,2023,39,Private Graph Extraction via Feature Explanations,TRUE,Yes,No,No
 PETS,2023,40,iSTELAN Disclosing Sensitive User Information by Mobile Magnetometer from Finger Touches,TRUE,No,No,No
 PETS,2023,41,SoK Managing risks of linkage attacks on data privacy,TRUE,Yes,No,No
-PETS,2023,42,Heads in the Clouds Measuring UniversitiesÅf Migration to Public Clouds Implications for Privacy & Academic Freedom,TRUE,Yes,No,No
+PETS,2023,42,Heads in the Clouds Measuring Universities¬Åf Migration to Public Clouds Implications for Privacy & Academic Freedom,TRUE,Yes,No,No
 PETS,2023,43,Lessons Learned Surveying the Practicality of Differential Privacy in the Industry,TRUE,Yes,No,No
 PETS,2023,44,Privacy Property Graph Towards Automated Privacy Threat Modeling via Static Graph-based Analysis,TRUE,No,No,No
 PETS,2023,45,DeepSE-WF Unified Security Estimation for Website Fingerprinting Defenses,TRUE,No,No,No
@@ -2963,7 +2963,7 @@ PETS,2023,103,Trifecta Faster High-Throughput Three-Party Computation over WAN U
 PETS,2023,104,Exploring the Privacy Risks of Adversarial VR Game Design,TRUE,Yes,No,No
 PETS,2023,105,"DP-SIPS A simpler, more scalable mechanism for differentially private partition selection",FALSE,No,No,No
 PETS,2023,106,Understanding EdTech's Privacy and Security Issues: Understanding the Perception and Awareness of Education Technologies' Privacy and Security Issues,TRUE,Yes,Yes,No
-PETS,2023,107,ResearchersÅf Experiences in Analyzing Privacy Policies Challenges and Opportunities,TRUE,Yes,Yes,No
+PETS,2023,107,Researchers¬Åf Experiences in Analyzing Privacy Policies Challenges and Opportunities,TRUE,Yes,Yes,No
 PETS,2023,108,Your DRM Can Watch You Too Exploring the Privacy Implications of Browsers (mis)Implementations of Widevine EME,TRUE,No,No,No
 PETS,2023,109,Privacy-Preserving Outsourced Certificate Validation,TRUE,Yes,No,No
 PETS,2023,110,Examining StyleGAN as a Utility-Preserving Face De-identification Method,TRUE,No,No,No
@@ -3829,7 +3829,7 @@ SP,2023,120,XFL Naming Functions in Binaries with Extreme Multi-label Learning.,
 SP,2023,121,Lambretta Learning to Rank for Twitter Soft Moderation.,TRUE,No,No,No
 SP,2023,122,Examining Zero-Shot Vulnerability Repair with Large Language Models.,FALSE,No,No,No
 SP,2023,123,Perceptions of Distributed Ledger Technology Key Management ? An Interview Study with Finance Professionals,TRUE,Yes,Yes,No
-SP,2023,124,É Switch Fast Kernel Context Isolation with Implicit Context Switches.,TRUE,No,No,No
+SP,2023,124,¬É√äSwitch Fast Kernel Context Isolation with Implicit Context Switches.,TRUE,No,No,No
 SP,2023,125,High-Order Masking of Lattice Signatures in Quasilinear Time.,FALSE,No,No,No
 SP,2023,126,Deepfake Text Detection Limitations and Opportunities.,TRUE,No,No,No
 SP,2023,127,Red Team vs. Blue Team A Real-World Hardware Trojan Detection Case Study Across Four Modern CMOS Technology Generations.,TRUE,No,No,No
@@ -3911,7 +3911,7 @@ USENIX,2014,7,Oxymoron Making {Fine-Grained} Memory Randomization Practical by A
 USENIX,2014,8,Man vs. Machine Practical Adversarial Detection of Malicious Crowdsourcing Workers,TRUE,Yes,No,No
 USENIX,2014,9,Password Managers Attacks and Defenses,TRUE,No,No,No
 USENIX,2014,10,Faster Private Set Intersection Based on {OT} Extension,TRUE,No,No,No
-USENIX,2014,11,The Long {ÅgTaileÅh} of Typosquatting Domain Names,TRUE,Yes,No,No
+USENIX,2014,11,The Long {¬ÅgTaile¬Åh} of Typosquatting Domain Names,TRUE,Yes,No,No
 USENIX,2014,12,Dynamic Hooks Hiding Control Flow Changes within {Non-Control} Data,FALSE,No,No,No
 USENIX,2014,13,Preventing Cryptographic Key Leakage in Cloud Virtual Machines,FALSE,No,No,No
 USENIX,2014,14,Optimizing Seed Selection for Fuzzing,FALSE,No,No,No
@@ -3919,7 +3919,7 @@ USENIX,2014,15,{Z?} An Optimizing Distributing {Zero-Knowledge} Compiler,TRUE,No
 USENIX,2014,16,{JIGSAW} Protecting Resource Access by Inferring Programmer Expectations,FALSE,No,No,No
 USENIX,2014,17,Brahmastra Driving Apps to Test the Security of {Third-Party} Components,TRUE,Yes,No,No
 USENIX,2014,18,A {Large-Scale} Analysis of the Security of Embedded Firmwares,TRUE,Yes,No,No
-USENIX,2014,19,Never Been {KIST} {TorÅfs} Congestion Management Blossoms with {Kernel-Informed} Socket Transport,FALSE,No,No,No
+USENIX,2014,19,Never Been {KIST} {Tor¬Åfs} Congestion Management Blossoms with {Kernel-Informed} Socket Transport,FALSE,No,No,No
 USENIX,2014,20,Precise Client-side Protection against {DOM-based} {Cross-Site} Scripting,FALSE,No,No,No
 USENIX,2014,21,{DSCRETE} Automatic Rendering of Forensic Information from Memory Images via Application Logic Reuse,TRUE,No,No,No
 USENIX,2014,22,{ROP} is Still Dangerous Breaking Modern Defenses,FALSE,No,No,No
@@ -3930,14 +3930,14 @@ USENIX,2014,26,Effective Attacks and Provable Defenses for Website Fingerprintin
 USENIX,2014,27,"{LibFTE} A Toolkit for Constructing Practical, {Format-Abiding} Encryption Schemes",FALSE,No,No,No
 USENIX,2014,28,A {Large-Scale} Empirical Analysis of Chinese Web Passwords,FALSE,No,No,No
 USENIX,2014,29,A Bayesian Approach to Privacy Enforcement in Smartphones,TRUE,No,No,No
-USENIX,2014,30,Telepathwords Preventing Weak Passwords by Reading {UsersÅf} Minds,FALSE,No,No,No
+USENIX,2014,30,Telepathwords Preventing Weak Passwords by Reading {Users¬Åf} Minds,FALSE,No,No,No
 USENIX,2014,31,{X-Force} {Force-Executing} Binary Programs for Security Applications,FALSE,No,No,No
 USENIX,2014,32,On the Feasibility of {Large-Scale} Infections of {iOS} Devices,FALSE,No,No,No
 USENIX,2014,33,Hulk Eliciting Malicious Behavior in Browser Extensions,TRUE,No,No,No
 USENIX,2014,34,Cardinal Pill Testing of System Virtual Machines,FALSE,No,No,No
 USENIX,2014,35,A Look at Targeted Attacks Through the Lense of an {NGO},TRUE,No,No,No
 USENIX,2014,36,{TapDance} {End-to-Middle} Anticensorship without Flow Blocking,FALSE,No,No,No
-USENIX,2014,37,The {EmperorÅfs} New Password Manager Security Analysis of Web-based Password Managers,FALSE,No,No,No
+USENIX,2014,37,The {Emperor¬Åfs} New Password Manager Security Analysis of Web-based Password Managers,FALSE,No,No,No
 USENIX,2014,38,ret2dir Rethinking Kernel Isolation,FALSE,No,No,No
 USENIX,2014,39,Gyrophone Recognizing Speech from Gyroscope Signals,FALSE,No,No,No
 USENIX,2014,40,Targeted Threat Index Characterizing and Quantifying {Politically-Motivated} Targeted Malware,TRUE,No,No,No
@@ -3953,7 +3953,7 @@ USENIX,2014,49,Revisiting {SSLTLS} Implementations New Bleichenbacher Side Chann
 USENIX,2014,50,From the Aether to the {Ethernet?Attacking} the Internet using Broadcast Digital Television,TRUE,Yes,No,No
 USENIX,2014,51,{TRUESET} Faster {Veri?able} Set Computations,FALSE,No,No,No
 USENIX,2014,52,On the Practical Exploitability of Dual {EC} in {TLS} Implementations,TRUE,No,No,No
-USENIX,2014,53,Mimesis Aegis A Mimicry Privacy {Shield?A} {SystemÅfs} Approach to Data Privacy on Public Cloud,TRUE,No,No,No
+USENIX,2014,53,Mimesis Aegis A Mimicry Privacy {Shield?A} {System¬Åfs} Approach to Data Privacy on Public Cloud,TRUE,No,No,No
 USENIX,2014,54,{SSOScan} Automated Testing of Web Applications for Single {Sign-On} Vulnerabilities,TRUE,No,No,No
 USENIX,2014,55,Password Portfolios and the {Finite-Effort} User Sustainably Managing Large Numbers of Accounts,FALSE,No,No,No
 USENIX,2014,56,Towards Reliable Storage of 56-bit Secrets in Human Memory,TRUE,No,No,No
@@ -3966,16 +3966,16 @@ USENIX,2014,62,Automatically Detecting Vulnerable Websites Before They Turn Mali
 USENIX,2014,63,Understanding the Dark Side of Domain Parking,TRUE,Yes,Yes,No
 USENIX,2014,64,When Governments Hack Opponents A Look at Actors and Technology,TRUE,No,No,No
 USENIX,2014,65,An {Internet-Wide} View of {Internet-Wide} Scanning,FALSE,No,No,No
-USENIX,2014,66,{XRay} Enhancing the {WebÅfs} Transparency with Differential Correlation,TRUE,Yes,No,No
+USENIX,2014,66,{XRay} Enhancing the {Web¬Åfs} Transparency with Differential Correlation,TRUE,Yes,No,No
 USENIX,2014,67,Privee An Architecture for Automatically Analyzing Web Privacy Policies,TRUE,Yes,No,No
 USENIX,2015,1,Finding Unknown Malice in 10 Seconds Mass Vetting for New Threats at the {Google-Play} Scale,TRUE,Yes,No,No
 USENIX,2015,2,Securing {Self-Virtualizing} Ethernet Devices,TRUE,No,No,No
 USENIX,2015,3,Measuring the Longitudinal Evolution of the Online Anonymous Marketplace Ecosystem,TRUE,Yes,No,No
-USENIX,2015,4,Eclipse Attacks on {BitcoinÅfs} {Peer-to-Peer} Network,TRUE,No,No,No
+USENIX,2015,4,Eclipse Attacks on {Bitcoin¬Åfs} {Peer-to-Peer} Network,TRUE,No,No,No
 USENIX,2015,5,"{WebWitness} Investigating, Categorizing, and Mitigating Malware Download Paths",FALSE,No,No,No
 USENIX,2015,6,Reassembleable Disassembling,FALSE,No,No,No
 USENIX,2015,7,{GSMem} Data Exfiltration from {Air-Gapped} Computers over {GSM} Frequencies,TRUE,No,No,No
-USENIX,2015,8,Anatomization and Protection of Mobile {AppsÅf} Location Privacy Threats,TRUE,No,No,No
+USENIX,2015,8,Anatomization and Protection of Mobile {Apps¬Åf} Location Privacy Threats,TRUE,No,No,No
 USENIX,2015,9,{EASEAndroid} Automatic Policy Analysis and Refinement for Security Enhanced Android via {Large-Scale} {Semi-Supervised} Learning,TRUE,No,No,No
 USENIX,2015,10,{Under-Constrained} Symbolic Execution Correctness Checking for Real Code,TRUE,No,No,No
 USENIX,2015,11,Automatic Generation of {Data-Oriented} Exploits,FALSE,No,No,No
@@ -3985,7 +3985,7 @@ USENIX,2015,14,Cookies Lack Integrity {Real-World} Implications,FALSE,No,No,No
 USENIX,2015,15,{M2R} Enabling Stronger Privacy in {MapReduce} Computation,FALSE,No,No,No
 USENIX,2015,16,Verified Correctness and Security of {OpenSSL} {HMAC},FALSE,No,No,No
 USENIX,2015,17,A Measurement Study on Co-residence Threat inside the Cloud,FALSE,No,No,No
-USENIX,2015,18,In the Compression {HornetÅfs} Nest A Security Study of Data Compression in Network Services,TRUE,No,No,No
+USENIX,2015,18,In the Compression {Hornet¬Åfs} Nest A Security Study of Data Compression in Network Services,TRUE,No,No,No
 USENIX,2015,19,A Placement Vulnerability Study in {Multi-Tenant} Public Clouds,FALSE,No,No,No
 USENIX,2015,20,{Post-Mortem} of a Zombie Conficker Cleanup After Six Years,TRUE,No,No,No
 USENIX,2015,21,"Compiler-instrumented, Dynamic {Secret-Redaction} of Legacy Processes for Attacker Deception",FALSE,No,No,No
@@ -3994,7 +3994,7 @@ USENIX,2015,23,Faster Secure Computation through Automatic Parallelization,FALSE
 USENIX,2015,24,Trends and Lessons from Three Years Fighting Malicious Extensions,TRUE,No,No,No
 USENIX,2015,25,{UIPicker} {User-Input} Privacy Identification in Mobile Applications,TRUE,No,No,No
 USENIX,2015,26,{CONIKS} Bringing Key Transparency to End Users,TRUE,Yes,No,No
-USENIX,2015,27,You {ShouldnÅft} Collect My Secrets Thwarting Sensitive Keystroke Leakage in Mobile {IME} Apps,TRUE,No,No,No
+USENIX,2015,27,You {Shouldn¬Åft} Collect My Secrets Thwarting Sensitive Keystroke Leakage in Mobile {IME} Apps,TRUE,No,No,No
 USENIX,2015,28,Meerkat Detecting Website Defacements through Image-based Object Recognition,TRUE,No,No,No
 USENIX,2015,29,"Mo(bile) Money, Mo(bile) Problems Analysis of Branchless Banking Applications in the Developing World",TRUE,Yes,No,No
 USENIX,2015,30,Type Casting Verification Stopping an Emerging Attack Vector,FALSE,No,No,No
@@ -4174,7 +4174,7 @@ USENIX,2017,64,Venerable Variadic Vulnerabilities Vanquished,TRUE,No,No,No
 USENIX,2017,65,{6thSense} A Context-aware Sensor-based Attack Detector for Smart Devices,TRUE,No,No,No
 USENIX,2017,66,{AuthentiCall} Efficient Identity and Content Authentication for Phone Calls,TRUE,No,No,No
 USENIX,2017,67,"See No Evil, Hear No Evil, Feel No Evil, Print No Evil Malicious Fill Patterns Detection in Additive Manufacturing",FALSE,No,No,No
-USENIX,2017,68,{CAnÅft} Touch This Software-only Mitigation against Rowhammer Attacks targeting Kernel Memory,FALSE,No,No,No
+USENIX,2017,68,{CAn¬Åft} Touch This Software-only Mitigation against Rowhammer Attacks targeting Kernel Memory,FALSE,No,No,No
 USENIX,2017,69,Seeing Through The Same Lens Introspecting Guest Address Space At Native Speed,TRUE,No,No,No
 USENIX,2017,70,{Constant-Time} Callees with {Variable-Time} Callers,FALSE,No,No,No
 USENIX,2017,71,How the Web Tangled Itself Uncovering the History of {Client-Side} Web ({In)Security},FALSE,No,No,No
@@ -4210,7 +4210,7 @@ USENIX,2018,15,{AttriGuard} A Practical Defense Against Attribute Inference Atta
 USENIX,2018,16,"O Single {Sign-Off}, Where Art Thou An Empirical Analysis of Single {Sign-On} Account Hijacking and Session Management on the Web",TRUE,No,No,No
 USENIX,2018,17,Turning Your Weakness Into a Strength Watermarking Deep Neural Networks by Backdooring,TRUE,No,No,No
 USENIX,2018,18,{NetHide} Secure and Practical Network Topology Obfuscation,FALSE,No,No,No
-USENIX,2018,19,Return Of {BleichenbacherÅfs} Oracle Threat ({{{{{ROBOT}}}}}),TRUE,No,No,No
+USENIX,2018,19,Return Of {Bleichenbacher¬Åfs} Oracle Threat ({{{{{ROBOT}}}}}),TRUE,No,No,No
 USENIX,2018,20,The aftermath of a crypto-ransomware attack at a large academic institution,TRUE,No,No,No
 USENIX,2018,21,{ATtention} Spanned Comprehensive Vulnerability Analysis of {AT} Commands Within the Android Ecosystem,TRUE,No,No,No
 USENIX,2018,22,Better managed than memorized Studying the Impact of Managers on Password Strength and Reuse,TRUE,No,No,No
@@ -4224,7 +4224,7 @@ USENIX,2018,29,Quack Scalable Remote Measurement of {Application-Layer} Censorsh
 USENIX,2018,30,Enabling Refinable {Cross-Host} Attack Investigation with Efficient Data Flow Tagging and Tracking,TRUE,No,No,No
 USENIX,2018,31,A Bad Dream Subverting Trusted Platform Module While You Are Sleeping,FALSE,No,No,No
 USENIX,2018,32,{End-Users} Get Maneuvered Empirical Analysis of Redirection Hijacking in Content Delivery Networks,FALSE,No,No,No
-USENIX,2018,33,{One&Done} A {Single-Decryption} {EM-Based} Attack on {OpenSSLÅfs} {Constant-Time} Blinded {RSA},FALSE,No,No,No
+USENIX,2018,33,{One&Done} A {Single-Decryption} {EM-Based} Attack on {OpenSSL¬Åfs} {Constant-Time} Blinded {RSA},FALSE,No,No,No
 USENIX,2018,34,An Empirical Analysis of Anonymity in Zcash,TRUE,No,No,No
 USENIX,2018,35,Polisis Automated Analysis and Presentation of Privacy Policies Using Deep Learning,TRUE,Yes,Yes,Yes
 USENIX,2018,36,Who Is Answering My Queries Understanding and Characterizing Interception of the {DNS} Resolution Path,TRUE,No,No,No
@@ -4253,7 +4253,7 @@ USENIX,2018,58,{DIZK} A Distributed Zero Knowledge Proof System,TRUE,No,No,No
 USENIX,2018,59,Skill Squatting Attacks on Amazon Alexa,FALSE,No,No,No
 USENIX,2018,60,Rethinking Access Control and Authentication for the Home Internet of Things ({{{{{IoT}}}}}),FALSE,No,No,No
 USENIX,2018,61,{CommanderSong} A Systematic Approach for Practical Adversarial Voice Recognition,TRUE,No,No,No
-USENIX,2018,62,We Still {DonÅft} Have Secure {Cross-Domain} Requests an Empirical Study of {CORS},TRUE,No,No,No
+USENIX,2018,62,We Still {Don¬Åft} Have Secure {Cross-Domain} Requests an Empirical Study of {CORS},TRUE,No,No,No
 USENIX,2018,63,Guarder A Tunable Secure Allocator,TRUE,No,No,No
 USENIX,2018,64,{End-to-End} Measurements of Email Spoofing Attacks,TRUE,No,No,No
 USENIX,2018,65,Vetting Single {Sign-On} {SDK} Implementations via Symbolic Reasoning,TRUE,No,No,No
@@ -4266,7 +4266,7 @@ USENIX,2018,71,{SAQL} A Stream-based Query System for {Real-Time} Abnormal Syste
 USENIX,2018,72,Forgetting of Passwords Ecological Theory and Data,TRUE,No,No,No
 USENIX,2018,73,{FlowCog} Context-aware Semantics Extraction and Analysis of Information Flow Leaks in Android Apps,FALSE,No,No,No
 USENIX,2018,74,How Do Tor Users Interact With Onion Services,TRUE,No,No,No
-USENIX,2018,75,{Schro?dingerÅfs} {RAT} Profiling the Stakeholders in the Remote Access Trojan Ecosystem,TRUE,No,No,No
+USENIX,2018,75,{Schro?dinger¬Åfs} {RAT} Profiling the Stakeholders in the Remote Access Trojan Ecosystem,TRUE,No,No,No
 USENIX,2018,76,The Rewards and Costs of Stronger Passwords in a University Linking Password Lifetime to Strength,FALSE,No,No,No
 USENIX,2018,77,{Off-Path} {TCP} Exploit How Wireless Routers Can Jeopardize Your Secrets,FALSE,No,No,No
 USENIX,2018,78,{WPSE} Fortifying Web Protocols via {Browser-Side} Security Monitoring,FALSE,No,No,No
@@ -4327,7 +4327,7 @@ USENIX,2019,32,{KEPLER} Facilitating Control-flow Hijacking Primitive Evaluation
 USENIX,2019,33,Why Do Adversarial Attacks Transfer Explaining Transferability of Evasion and Poisoning Attacks,FALSE,No,No,No
 USENIX,2019,34,The {CrossPath} Attack Disrupting the {SDN} Control Channel via Shared Links,FALSE,No,No,No
 USENIX,2019,35,What Are You Searching For A Remote Keylogging Attack on Search Engine Autocomplete,TRUE,No,No,No
-USENIX,2019,36,"{ÅgJohnny}, you are {fired!Åh} ? Spoofing {OpenPGP} and {SMIME} Signatures in Emails",TRUE,No,No,No
+USENIX,2019,36,"{¬ÅgJohnny}, you are {fired!¬Åh} ? Spoofing {OpenPGP} and {SMIME} Signatures in Emails",TRUE,No,No,No
 USENIX,2019,37,{HardFails} Insights into {Software-Exploitable} Hardware Bugs,TRUE,Yes,No,No
 USENIX,2019,38,50 Ways to Leak Your Data An Exploration of Apps' Circumvention of the Android Permissions System,TRUE,Yes,No,No
 USENIX,2019,39,High Precision Detection of Business Email Compromise,TRUE,Yes,No,No
@@ -4344,7 +4344,7 @@ USENIX,2019,49,Robust Website Fingerprinting Through the Cache Occupancy Channel
 USENIX,2019,50,Computer Security and Privacy in the Interactions Between Victim Service Providers and Human Trafficking Survivors,TRUE,Yes,No,No
 USENIX,2019,51,{XONN} {XNOR-based} Oblivious Deep Neural Network Inference,TRUE,Yes,Yes,No
 USENIX,2019,52,{IframesPopups} Are Dangerous in Mobile {WebView} Studying and Mitigating Differential Context Vulnerabilities,TRUE,No,No,No
-USENIX,2019,53,Exploiting Unprotected {IO} Operations in {AMDÅfs} Secure Encrypted Virtualization,FALSE,No,No,No
+USENIX,2019,53,Exploiting Unprotected {IO} Operations in {AMD¬Åfs} Secure Encrypted Virtualization,FALSE,No,No,No
 USENIX,2019,54,From {IP} {ID} to Device {ID} and {KASLR} Bypass,TRUE,No,No,No
 USENIX,2019,55,When the Signal is in the Noise Exploiting Diffix's Sticky Noise,TRUE,Yes,Yes,No
 USENIX,2019,56,All Things Considered An Analysis of {IoT} Devices on Home Networks,TRUE,Yes,No,No
@@ -4545,17 +4545,17 @@ USENIX,2020,137,"Understanding security mistakes developers make Qualitative ana
 USENIX,2020,138,{PARTEMU} Enabling Dynamic Analysis of {Real-World} {TrustZone} Software Using Emulation,FALSE,No,No,No
 USENIX,2020,139,{SANNS} Scaling Up Secure Approximate {k-Nearest} Neighbors Search,TRUE,No,No,No
 USENIX,2020,140,"{SENG}, the {SGX-Enforcing} Network Gateway Authorizing Communication from Shielded Clients",TRUE,No,No,No
-USENIX,2020,141,Data Recovery from {ÅgScrubbedÅh} {NAND} Flash Storage Need for Analog Sanitization,TRUE,Yes,No,No
-USENIX,2020,142,{DevilÅfs} Whisper A General Approach for Physical Adversarial Attacks against Commercial Black-box Speech Recognition Devices,TRUE,No,No,No
+USENIX,2020,141,Data Recovery from {¬ÅgScrubbed¬Åh} {NAND} Flash Storage Need for Analog Sanitization,TRUE,Yes,No,No
+USENIX,2020,142,{Devil¬Åfs} Whisper A General Approach for Physical Adversarial Attacks against Commercial Black-box Speech Recognition Devices,TRUE,No,No,No
 USENIX,2020,143,From Control Model to Program Investigating Robotic Aerial Vehicle Accidents with {MAYDAY},TRUE,Yes,Yes,No
 USENIX,2020,144,{FuzzGen} Automatic Fuzzer Generation,TRUE,No,No,No
 USENIX,2020,145,I have too much respect for my elders' Understanding South African Mobile Users' Perceptions of Privacy and Current Behaviors on Facebook and {WhatsApp},TRUE,No,No,No
 USENIX,2020,146,Breaking Secure Pairing of Bluetooth Low Energy Using Downgrade Attacks,FALSE,No,No,No
 USENIX,2020,147,{TeeRex} Discovery and Exploitation of Memory Corruption Vulnerabilities in {SGX} Enclaves,TRUE,No,No,No
-USENIX,2020,148,An Observational Investigation of Reverse {EngineersÅf} Processes,FALSE,No,No,No
+USENIX,2020,148,An Observational Investigation of Reverse {Engineers¬Åf} Processes,FALSE,No,No,No
 USENIX,2020,149,Droplet Decentralized Authorization and Access Control for Encrypted Data Streams,TRUE,No,No,No
 USENIX,2020,150,Stealthy Tracking of Autonomous Vehicles with Cache Side Channels,FALSE,No,No,No
-USENIX,2020,151,Detecting Stuffing of a {UserÅfs} Credentials at Her Own Accounts,FALSE,No,No,No
+USENIX,2020,151,Detecting Stuffing of a {User¬Åfs} Credentials at Her Own Accounts,FALSE,No,No,No
 USENIX,2020,152,{PHMon} A Programmable Hardware Monitor and Its Security Use Cases,TRUE,No,No,No
 USENIX,2020,153,{SHA-1} is a Shambles First {Chosen-Prefix} Collision on {SHA-1} and Application to the {PGP} Web of Trust,FALSE,No,No,No
 USENIX,2020,154,{RELOAD+REFRESH} Abusing Cache Replacement Policies to Perform Stealthy Cache Attacks,FALSE,No,No,No
@@ -4667,7 +4667,7 @@ USENIX,2021,102,{APICraft} Fuzz Driver Generation for Closed-source {SDK} Librar
 USENIX,2021,103,{PASAN} Detecting Peripheral Access Concurrency Bugs within {Bare-Metal} Embedded Applications,FALSE,No,No,No
 USENIX,2021,104,"Helping Users Automatically Find and Manage Sensitive, Expendable Files in Cloud Storage",TRUE,No,No,No
 USENIX,2021,105,{DOLMA} Securing Speculation with the Principle of Transient {Non-Observability},TRUE,No,No,No
-USENIX,2021,106,{KalÉ√ido} {Real-Time} Privacy Control for {Eye-Tracking} Systems,FALSE,No,No,No
+USENIX,2021,106,{Kal¬É√Éido} {Real-Time} Privacy Control for {Eye-Tracking} Systems,FALSE,No,No,No
 USENIX,2021,107,{PACStack} an Authenticated Call Stack,FALSE,No,No,No
 USENIX,2021,108,Sharing More and Checking Less Leveraging Common Input Keywords to Detect Bugs in Embedded Systems,TRUE,No,No,No
 USENIX,2021,109,{PEARL} Plausibly Deniable Flash Translation Layer using {WOM} coding,TRUE,Yes,Yes,No
@@ -5079,7 +5079,7 @@ USENIX,2023,12,Efficient Unbalanced Private Set Intersection Cardinality and Use
 USENIX,2023,13,{GLeeFuzz} Fuzzing {WebGL} Through Error Message Guided Mutation,TRUE,No,No,No
 USENIX,2023,14,Mitigating Security Risks in Linux with {KLAUS} A Method for Evaluating Patch Correctness,FALSE,No,No,No
 USENIX,2023,15,{InfinityGauntlet} Expose Smartphone Fingerprint Authentication to Brute-force Attack,TRUE,No,No,No
-USENIX,2023,16,"Log {ItÅfs} Big, {ItÅfs} Heavy, {ItÅfs} Filled with Personal Data! Measuring the Logging of Sensitive Information in the Android Ecosystem",TRUE,Yes,Yes,No
+USENIX,2023,16,"Log {It¬Åfs} Big, {It¬Åfs} Heavy, {It¬Åfs} Filled with Personal Data! Measuring the Logging of Sensitive Information in the Android Ecosystem",TRUE,Yes,Yes,No
 USENIX,2023,17,{X-Adv} Physical Adversarial Object Attacks against X-ray Prohibited Item Detection,TRUE,Yes,No,No
 USENIX,2023,18,Knowledge Expansion and Counterfactual Interaction for {Reference-Based} Phishing Detection,TRUE,No,No,No
 USENIX,2023,19,Sherlock on Specs Building {LTE} Conformance Tests through Automated Reasoning,FALSE,No,No,No
@@ -5094,7 +5094,7 @@ USENIX,2023,27,One Server for the Price of Two Simple and Fast {Single-Server} P
 USENIX,2023,28,{Near-Ultrasound} Inaudible Trojan (Nuit) Exploiting Your Speaker to Attack Your Microphone,TRUE,No,No,No
 USENIX,2023,29,Rosetta Enabling Robust {TLS} Encrypted Traffic Classification in Diverse Network Environments with {TCP-Aware} Traffic Augmentation,FALSE,No,No,No
 USENIX,2023,30,Squint Hard Enough Attacking Perceptual Hashing with Adversarial Machine Learning,TRUE,Yes,Yes,No
-USENIX,2023,31,Auditory Eyesight Demystifying {É s-Precision} Keystroke Tracking Attacks on Unconstrained Keyboard Inputs,TRUE,No,No,No
+USENIX,2023,31,Auditory Eyesight Demystifying {¬É√äs-Precision} Keystroke Tracking Attacks on Unconstrained Keyboard Inputs,TRUE,No,No,No
 USENIX,2023,32,Powering Privacy On the Energy Demand and Feasibility of Anonymity Networks on Smartphones,FALSE,No,No,No
 USENIX,2023,33,{PoliGraph} Automated Privacy Policy Analysis using Knowledge Graphs,TRUE,Yes,No,No
 USENIX,2023,34,Lost in Conversion Exploit Data Structure Conversion with Attribute Loss to Break Android Systems,TRUE,No,No,No
@@ -5139,7 +5139,7 @@ USENIX,2023,72,Password Guessing Using Random Forest,FALSE,No,No,No
 USENIX,2023,73,Formal Analysis and Patching of {BLE-SC} Pairing,TRUE,No,No,No
 USENIX,2023,74,Inductive Graph Unlearning,TRUE,Yes,No,No
 USENIX,2023,75,Strategies and Vulnerabilities of Participants in Venezuelan Influence Operations,TRUE,No,No,No
-USENIX,2023,76,"{ÅgSecurity} is not my field, {IÅfm} a stats {guyÅh} A Qualitative Root Cause Analysis of Barriers to Adversarial Machine Learning Defenses in Industry",TRUE,Yes,No,No
+USENIX,2023,76,"{¬ÅgSecurity} is not my field, {I¬Åfm} a stats {guy¬Åh} A Qualitative Root Cause Analysis of Barriers to Adversarial Machine Learning Defenses in Industry",TRUE,Yes,No,No
 USENIX,2023,77,{PROGRAPHER} An Anomaly Detection System based on Provenance Graph Embedding,FALSE,No,No,No
 USENIX,2023,78,{PORE} Provably Robust Recommender Systems against Data Poisoning Attacks,FALSE,No,No,No
 USENIX,2023,79,How Effective is {Multiple-Vantage-Point} Domain Control Validation,FALSE,No,No,No
@@ -5211,7 +5211,7 @@ USENIX,2023,144,How to Bind Anonymous Credentials to Humans,FALSE,No,No,No
 USENIX,2023,145,Spying through Your Voice Assistants Realistic Voice Command Fingerprinting,TRUE,No,No,No
 USENIX,2023,146,One Size Does not Fit All Quantifying the Risk of Malicious App Encounters for Different Android User Profiles,TRUE,No,No,No
 USENIX,2023,147,Private {Proof-of-Stake} Blockchains using {Differentially-Private} Stake Distortion,TRUE,No,No,No
-USENIX,2023,148,{EducatorsÅf} Perspectives of Using (or Not Using) Online Exam Proctoring,TRUE,No,No,No
+USENIX,2023,148,{Educators¬Åf} Perspectives of Using (or Not Using) Online Exam Proctoring,TRUE,No,No,No
 USENIX,2023,149,{TRust} A Compilation Framework for In-process Isolation to Protect Safe Rust against Untrusted Code,TRUE,No,No,No
 USENIX,2023,150,{VIPER} Spotting {Syscall-Guard} Variables for {Data-Only} Attacks,TRUE,No,No,No
 USENIX,2023,151,{FISHFUZZ} Catch Deeper Bugs by Throwing Larger Nets,FALSE,No,No,No
@@ -5220,11 +5220,11 @@ USENIX,2023,153,Extracting Training Data from Diffusion Models,TRUE,No,No,No
 USENIX,2023,154,{ARI} Attestation of Real-time Mission Execution Integrity,FALSE,No,No,No
 USENIX,2023,155,Gradient Obfuscation Gives a False Sense of Security in Federated Learning,FALSE,No,No,No
 USENIX,2023,156,Long Live The Honey Badger Robust Asynchronous {DPSS} and its Applications,FALSE,No,No,No
-USENIX,2023,157,{ÅgMillions} of people are watching {youÅh} Understanding the {Digital-Safety} Needs and Practices of Creators,TRUE,No,No,No
+USENIX,2023,157,{¬ÅgMillions} of people are watching {you¬Åh} Understanding the {Digital-Safety} Needs and Practices of Creators,TRUE,No,No,No
 USENIX,2023,158,Bleem Packet Sequence Oriented Fuzzing for Protocol Implementations,TRUE,No,No,No
 USENIX,2023,159,You Can't See Me Physical Removal Attacks on {LiDAR-based} Autonomous Vehicles Driving Frameworks,FALSE,No,No,No
 USENIX,2023,160,{TRIDENT} Towards Detecting and Mitigating Web-based Social Engineering Attacks,TRUE,Yes,No,No
-USENIX,2023,161,Every Signature is Broken On the Insecurity of Microsoft {OfficeÅfs} {OOXML} Signatures,FALSE,No,No,No
+USENIX,2023,161,Every Signature is Broken On the Insecurity of Microsoft {Office¬Åfs} {OOXML} Signatures,FALSE,No,No,No
 USENIX,2023,162,Bilingual Problems Studying the Security Risks Incurred by Native Extensions in Scripting Languages,FALSE,No,No,No
 USENIX,2023,163,{MTSan} A Feasible and Practical Memory Sanitizer for Fuzzing {COTS} Binaries,FALSE,No,No,No
 USENIX,2023,164,All of them claim to be the best Multi-perspective study of {VPN} users and {VPN} providers,TRUE,Yes,No,No
@@ -5242,7 +5242,7 @@ USENIX,2023,175,Efficient {3PC} for Binary Circuits with Application to {Malicio
 USENIX,2023,176,Fuzz The Power Dual-role State Guided Black-box Fuzzing for {USB} Power Delivery,TRUE,No,No,No
 USENIX,2023,177,The Impostor Among {US(B)} {Off-Path} Injection Attacks on {USB} Communications,FALSE,No,No,No
 USENIX,2023,178,{R?B} Ransomware over Modern Web Browsers,TRUE,No,No,No
-USENIX,2023,179,Fourteen Years in the Life A Root {ServerÅfs} Perspective on {DNS} Resolver Security,TRUE,No,No,No
+USENIX,2023,179,Fourteen Years in the Life A Root {Server¬Åfs} Perspective on {DNS} Resolver Security,TRUE,No,No,No
 USENIX,2023,180,Diving into Robocall Content with {SnorCall},TRUE,Yes,No,No
 USENIX,2023,181,Formal Analysis of {SPDM} Security Protocol and Data Model version 1.2,FALSE,No,No,No
 USENIX,2023,182,Medusa Attack Exploring Security Hazards of {In-App} {QR} Code Scanning,TRUE,Yes,No,No
@@ -5263,7 +5263,7 @@ USENIX,2023,196,Exorcising Wraith Protecting {LiDAR-based} Object Detector in Au
 USENIX,2023,197,Downgrading {DNSSEC} How to Exploit Crypto Agility for Hijacking Signed Zones,TRUE,No,No,No
 USENIX,2023,198,{POLICYCOMP} Counterpart Comparison of Privacy Policies Uncovers Overbroad Personal Data Collection Practices,TRUE,Yes,Yes,No
 USENIX,2023,199,Capstone A Capability-based Foundation for Trustless Secure Memory Access,FALSE,No,No,No
-USENIX,2023,200,"{ÅgTo} Do This Properly, You Need More {ResourcesÅh} The Hidden Costs of Introducing Simulated Phishing Campaigns",TRUE,No,No,No
+USENIX,2023,200,"{¬ÅgTo} Do This Properly, You Need More {Resources¬Åh} The Hidden Costs of Introducing Simulated Phishing Campaigns",TRUE,No,No,No
 USENIX,2023,201,Prime Match A {Privacy-Preserving} Inventory Matching System,TRUE,No,No,No
 USENIX,2023,202,{ACTOR} {Action-Guided} Kernel Fuzzing,FALSE,No,No,No
 USENIX,2023,203,{FloatZone} Accelerating Memory Error Detection using the Floating Point Unit,TRUE,No,No,No
@@ -5278,18 +5278,18 @@ USENIX,2023,211,{TAP} Transparent and {Privacy-Preserving} Data Services,TRUE,No
 USENIX,2023,212,Demystifying Pointer Authentication on Apple M1,TRUE,No,No,No
 USENIX,2023,213,Greenhouse {Single-Service} Rehosting of {Linux-Based} Firmware Binaries in {User-Space} Emulation,FALSE,No,No,No
 USENIX,2023,214,Timeless Timing Attacks and Preload Defenses in Tor's {DNS} Cache,TRUE,No,No,No
-USENIX,2023,215,Bug {HuntersÅf} Perspectives on the Challenges and Benefits of the Bug Bounty Ecosystem,TRUE,Yes,Yes,No
+USENIX,2023,215,Bug {Hunters¬Åf} Perspectives on the Challenges and Benefits of the Bug Bounty Ecosystem,TRUE,Yes,Yes,No
 USENIX,2023,216,Credit Karma Understanding Security Implications of Exposed Cloud Services through Automated Capability Inference,TRUE,Yes,No,No
 USENIX,2023,217,Three Lessons From Threema Analysis of a Secure Messenger,TRUE,No,No,No
 USENIX,2023,218,Rods with Laser Beams Understanding Browser Fingerprinting on Phishing Pages,TRUE,No,No,No
 USENIX,2023,219,Time for Change How Clocks Break {UWB} Secure Ranging,TRUE,No,No,No
 USENIX,2023,220,{TPatch} A Triggered Physical Adversarial Patch,TRUE,No,No,No
 USENIX,2023,221,({M)WAIT} for It Bridging the Gap between Microarchitectural and Architectural Side Channels,FALSE,No,No,No
-USENIX,2023,222,{DonÅft} be Dense Efficient Keyword {PIR} for Sparse Databases,FALSE,No,No,No
+USENIX,2023,222,{Don¬Åft} be Dense Efficient Keyword {PIR} for Sparse Databases,FALSE,No,No,No
 USENIX,2023,223,{EnigMap} {External-Memory} Oblivious Map for Secure Enclaves,FALSE,No,No,No
 USENIX,2023,224,Guarding Serverless Applications with Kalium,FALSE,No,No,No
 USENIX,2023,225,Practical Asynchronous High-threshold Distributed Key Generation and Distributed Polynomial Sampling,FALSE,No,No,No
-USENIX,2023,226,Did the Shark Eat the Watchdog in the {NTP} Pool Deceiving the {NTP} {PoolÅfs} Monitoring System,TRUE,No,No,No
+USENIX,2023,226,Did the Shark Eat the Watchdog in the {NTP} Pool Deceiving the {NTP} {Pool¬Åfs} Monitoring System,TRUE,No,No,No
 USENIX,2023,227,Rethinking System Audit Architectures for High Event Coverage and Synchronous Log Availability,FALSE,No,No,No
 USENIX,2023,228,Aegis Mitigating Targeted Bit-flip Attacks against Deep Neural Networks,FALSE,No,No,No
 USENIX,2023,229,{WaterBear} Practical Asynchronous {BFT} Matching Security Guarantees of Partially Synchronous {BFT},FALSE,No,No,No
@@ -5314,12 +5314,12 @@ USENIX,2023,247,"Hey Kimya, Is My Smart Speaker Spying on Me Taking Control of S
 USENIX,2023,248,The Maginot Line Attacking the Boundary of {DNS} Caching Protection,TRUE,No,No,No
 USENIX,2023,249,{MorFuzz} Fuzzing Processor via Runtime Instruction Morphing enhanced Synchronizable Co-simulation,TRUE,No,No,No
 USENIX,2023,250,"If I could do this, I feel anyone {could} The Design and Evaluation of a Secondary Authentication Factor Manager",TRUE,No,No,No
-USENIX,2023,251,Device Tracking via {LinuxÅfs} New {TCP} Source Port Selection Algorithm,TRUE,No,No,No
+USENIX,2023,251,Device Tracking via {Linux¬Åfs} New {TCP} Source Port Selection Algorithm,TRUE,No,No,No
 USENIX,2023,252,Pushed by Accident A {Mixed-Methods} Study on Strategies of Handling Secret Information in Source Code Repositories,TRUE,Yes,No,No
 USENIX,2023,253,{UVSCAN} Detecting {Third-Party} Component Usage Violations in {IoT} Firmware,FALSE,No,No,No
 USENIX,2023,254,The Most Dangerous Codec in the World Finding and Exploiting Vulnerabilities in H.264 Decoders,FALSE,No,No,No
 USENIX,2023,255,Detecting {Multi-Step} {IAM} Attacks in {AWS} Environments via Model Checking,TRUE,No,No,No
-USENIX,2023,256,{ÅgEmployees} Who {DonÅft} Accept the Time Security Takes Are Not Aware {EnoughÅh} The {CISO} View of {Human-Centred} Security,TRUE,No,No,No
+USENIX,2023,256,{¬ÅgEmployees} Who {Don¬Åft} Accept the Time Security Takes Are Not Aware {Enough¬Åh} The {CISO} View of {Human-Centred} Security,TRUE,No,No,No
 USENIX,2023,257,Ultimate {SLH} Taking Speculative Load Hardening to the Next Level,TRUE,No,No,No
 USENIX,2023,258,An {Input-Agnostic} Hierarchical Deep Learning Framework for Traffic Fingerprinting,TRUE,No,No,No
 USENIX,2023,259,{PROVIDENCE} a Flexible {Round-by-Round} {Risk-Limiting} Audit,TRUE,Yes,Yes,No
@@ -5345,7 +5345,7 @@ USENIX,2023,278,"Know Your Cybercriminal Evaluating Attacker Preferences by Meas
 USENIX,2023,279,{McFIL} Model Counting {Functionality-Inherent} Leakage,FALSE,No,No,No
 USENIX,2023,280,A Hybrid Alias Analysis and Its Application to Global Variable Protection in the Linux Kernel,TRUE,No,No,No
 USENIX,2023,281,Decompiling x86 Deep Neural Network Executables,FALSE,No,No,No
-USENIX,2023,282,"{ÅgI} wouldn't want my unsafe code to run my {pacemakerÅh} An Interview Study on the Use, Comprehension, and Perceived Risks of Unsafe Rust",TRUE,Yes,No,No
+USENIX,2023,282,"{¬ÅgI} wouldn't want my unsafe code to run my {pacemaker¬Åh} An Interview Study on the Use, Comprehension, and Perceived Risks of Unsafe Rust",TRUE,Yes,No,No
 USENIX,2023,283,Exploring the Unknown {DTLS} Universe Analysis of the {DTLS} Server Ecosystem on the Internet,FALSE,No,No,No
 USENIX,2023,284,Egg Hunt in Tesla Infotainment A First Look at Reverse Engineering of Qt Binaries,FALSE,No,No,No
 USENIX,2023,285,{PTW} Pivotal Tuning Watermarking for {Pre-Trained} Image Generators,TRUE,No,No,No
@@ -5360,7 +5360,7 @@ USENIX,2023,293,{ARMore} Pushing Love Back Into Binaries,FALSE,No,No,No
 USENIX,2023,294,Examining Power Dynamics and User Privacy in Smart Technology Use Among Jordanian Households,TRUE,Yes,Yes,No
 USENIX,2023,295,Are You Spying on Me {Large-Scale} Analysis on {IoT} Data Exposure through Companion Apps,TRUE,Yes,No,No
 USENIX,2023,296,{WHIP} Improving Static Vulnerability Detection in Web Application by Forcing tools to Collaborate,TRUE,Yes,No,No
-USENIX,2023,297,Defining Broken User Experiences and Remediation Tactics When {Ad-Blocking} or {Tracking-Protection} Tools Break a {WebsiteÅfs} User Experience,TRUE,No,No,No
+USENIX,2023,297,Defining Broken User Experiences and Remediation Tactics When {Ad-Blocking} or {Tracking-Protection} Tools Break a {Website¬Åfs} User Experience,TRUE,No,No,No
 USENIX,2023,298,Union under Duress Understanding Hazards of Duplicate Resource Mismediation in Android Software Supply Chain,TRUE,No,No,No
 USENIX,2023,299,Glaze Protecting Artists from Style Mimicry by {Text-to-Image} Models,TRUE,No,No,No
 USENIX,2023,300,{BASECOMP} A Comparative Analysis for Integrity Protection in Cellular Baseband Software,FALSE,No,No,No
@@ -5412,7 +5412,7 @@ USENIX,2023,345,No more Reviewer #2 Subverting Automatic {Paper-Reviewer} Assign
 USENIX,2023,346,Tubes Among Us Analog Attack on Automatic Speaker Identification,TRUE,No,No,No
 USENIX,2023,347,Cheesecloth {Zero-Knowledge} Proofs of Real World Vulnerabilities,TRUE,No,No,No
 USENIX,2023,348,Confusum Contractum Confused Deputy Vulnerabilities in Ethereum Smart Contracts,FALSE,No,No,No
-USENIX,2023,349,It's the Equivalent of Feeling Like You're in {JailÅh} Lessons from Firsthand and Secondhand Accounts of {IoT-Enabled} Intimate Partner Abuse,TRUE,Yes,Yes,No
+USENIX,2023,349,It's the Equivalent of Feeling Like You're in {Jail¬Åh} Lessons from Firsthand and Secondhand Accounts of {IoT-Enabled} Intimate Partner Abuse,TRUE,Yes,Yes,No
 USENIX,2023,350,{AIFORE} Smart Fuzzing Based on Automatic Input Format Reverse Engineering,TRUE,No,No,No
 USENIX,2023,351,Automated Security Analysis of Exposure Notification Systems,FALSE,No,No,No
 USENIX,2023,352,{PUMM} Preventing {Use-After-Free} Using Execution Unit Partitioning,FALSE,No,No,No
@@ -5458,7 +5458,7 @@ USENIX,2023,391,Assessing Anonymity Techniques Employed in German Court Decision
 USENIX,2023,392,Detecting Union Type Confusion in Component Object Model,TRUE,No,No,No
 USENIX,2023,393,Silent Bugs Matter A Study of {Compiler-Introduced} Security Bugs,TRUE,No,No,No
 USENIX,2023,394,{FreeEagle} Detecting Complex Neural Trojans in {Data-Free} Cases,FALSE,No,No,No
-USENIX,2023,395,"{ÅgIf} sighted people know, I should be able to {knowÅh} Privacy Perceptions of Bystanders with Visual Impairments around Camera-based Technology",TRUE,No,No,No
+USENIX,2023,395,"{¬ÅgIf} sighted people know, I should be able to {know¬Åh} Privacy Perceptions of Bystanders with Visual Impairments around Camera-based Technology",TRUE,No,No,No
 USENIX,2023,396,Oops..! I Glitched It Again! How to {Multi-Glitch} the {Glitching-Protections} on {ARM} {TrustZone-M},TRUE,No,No,No
 USENIX,2023,397,Glimpse {On-Demand} {PoW} Light Client with {Constant-Size} Storage for {DeFi},FALSE,No,No,No
 USENIX,2023,398,autofz Automated Fuzzer Composition at Runtime,FALSE,No,No,No
