@@ -44,6 +44,4 @@ The dataset is provided in CSV format.
 
 ## Notes
 
-This repository contains annotation data and metadata only. The underlying research papers are not redistributed.
-
-This repository has been anonymized for double-blind peer review. No information identifying the authors of the present submission is included in the repository.
+This repository contains annotation data, metadata, and analysis scripts only. The underlying research papers are not redistributed.
