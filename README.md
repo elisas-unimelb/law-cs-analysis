@@ -16,6 +16,8 @@ The dataset is provided in CSV format.
 
 ## File Registry
 
+### Datasets
+
 - `S&P_All_Scoping.csv`
   - List of all 5,487 papers initially reviewed. The dataset indicates whether each paper was determined to be within the study scope (771 papers) and whether it was selected for the broad review phase (250 papers) or the focused review phase (50 papers).
 
@@ -30,9 +32,15 @@ The dataset is provided in CSV format.
 
 - `Focused50_AuthorLegalBackground.csv`
   - Information regarding any legal education, appointments, or publications among authors of papers included in the 50-paper set.
- 
-- analysis/conference_trends.py
-  - Python script for reproducing the annual publication trends reported in Figures 1 and F.1 of the paper.
+
+### Analysis Scripts
+
+- **`analysis/conference_trends.py`**: Computes annual counts and proportions of law-engaged papers by venue and generates PGFPlots sources for Figures 1 and F.1.
+- **`analysis/longitudinal_data.py`**: Shared data preparation, category aggregation, population expansion, and confidence-interval calculations.
+- **`analysis/longitudinal_pgfplots.py`**: Generates PGFPlots sources and data for Figures 3, 5, E.1, and E.2, plus alternative share-based visualizations.
+- **`analysis/geographic_timeseries.py`**: Processes annotations on specific laws and jurisdictions and constructs privacy-related comparisons.
+- **`analysis/geographic_timeseries_pgfplots.py`**: Generates PGFPlots visualizations for laws, jurisdictions, and the privacy-related comparison in Figure 4.
+
 
 ## Notes
 
