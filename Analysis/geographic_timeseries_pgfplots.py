@@ -1,0 +1,338 @@
+# /// script
+# requires-python = ">=3.11"
+# dependencies = [
+#   "openpyxl>=3.1,<4",
+#   "pandas>=3,<4",
+#   "scipy>=1.16,<2",
+# ]
+# ///
+
+"""Generate PGFPlots small multiples for laws and jurisdictions over time."""
+
+from __future__ import annotations
+
+import logging
+import math
+from collections import Counter
+from pathlib import Path
+from typing import Any
+
+import pandas as pd
+
+import geographic_timeseries as geography
+import longitudinal_data as source
+import longitudinal_pgfplots as plots
+
+LOGGER = logging.getLogger(__name__)
+PANEL_COUNT = 8
+COLORS = plots.TOPIC_COLORS[:PANEL_COUNT]
+PRIVACY_COLORS = ("264F80", "D55E00")
+
+
+def leading_labels(rows: list[dict[str, Any]], missing_label: str) -> tuple[str, ...]:
+    """Select the most frequently observed labels with deterministic tie breaks."""
+    totals = Counter()
+    for row in rows:
+        label = str(row["category"])
+        if label != missing_label:
+            totals[label] += int(row["count"])
+    return tuple(
+        label
+        for label, _count in sorted(
+            totals.items(), key=lambda item: (-item[1], item[0])
+        )[:PANEL_COUNT]
+    )
+
+
+def generate_dimension(
+    records: pd.DataFrame,
+    *,
+    dimension: str,
+    column: str,
+    csv_filename: str,
+    tex_filename: str,
+) -> None:
+    """Generate one selected-category data file and PGFPlots figure."""
+    rows, _all_labels, years = geography.prepare_dimension(
+        records, dimension=dimension, column=column
+    )
+    law_engaged, all_papers = source.load_annual_populations(years)
+    expanded = source.expand_to_population(rows, law_engaged, all_papers)
+    labels = leading_labels(expanded, geography.MISSING_LABELS[dimension])
+    totals = source.totals_for_labels(expanded, labels)
+
+    csv_path, column_names = plots.write_wide_csv(expanded, labels, years, csv_filename)
+    plots.write_plot_tex(
+        rows=expanded,
+        labels=labels,
+        totals=totals,
+        years=years,
+        csv_path=csv_path,
+        column_names=column_names,
+        colors=COLORS,
+        columns=4,
+        title=None,
+        filename=tex_filename,
+        shared_x_label=True,
+        horizontal_sep_override="0.25in",
+    )
+    LOGGER.info("Selected %s panels: %s", dimension, ", ".join(labels))
+
+
+def write_two_series_count_tex(
+    *,
+    rows: list[dict[str, Any]],
+    labels: tuple[str, ...],
+    totals: tuple[int, ...],
+    years: tuple[int, ...],
+    csv_path: Path,
+    column_names: tuple[tuple[str, str, str], ...],
+    filename: str,
+    colors: tuple[str, str] = PRIVACY_COLORS,
+    width: str = "6.65in",
+    height: str = "2.25in",
+    scale_only_axis: bool = True,
+    tick_years: tuple[int, ...] | None = None,
+    text_size: str = r"\scriptsize",
+    legend_labels: tuple[str, str] | None = None,
+) -> Path:
+    """Write a shared-axis comparison of two imputed paper-count series."""
+    maximum = max(float(row["estimated_high_papers"]) for row in rows)
+    ceiling = plots.nice_ceiling(maximum)
+    if ceiling <= 20:
+        tick_step = 5.0
+    elif ceiling <= 50:
+        tick_step = 10.0
+    elif ceiling <= 100:
+        tick_step = 20.0
+    elif ceiling <= 200:
+        tick_step = 25.0
+    else:
+        tick_step = 50.0
+    ticks = [index * tick_step for index in range(math.floor(ceiling / tick_step) + 1)]
+    if ticks[-1] < ceiling:
+        ticks.append(ceiling)
+    tick_text = ",".join(f"{tick:.0f}" for tick in ticks)
+    csv_relative_path = csv_path.relative_to(source.REPO_ROOT).as_posix()
+    year_ticks = ",".join(str(year) for year in (tick_years or years))
+    scale_only_axis_option = "scale only axis," if scale_only_axis else ""
+
+    displayed_labels = legend_labels or labels
+    layers = []
+    for index, (displayed_label, total, names, color) in enumerate(
+        zip(displayed_labels, totals, column_names, colors, strict=True), start=1
+    ):
+        estimate, low, high = names
+        layers.append(
+            "\n".join(
+                (
+                    rf"\addplot[name path=privacyLow{index},draw=none,forget plot] "
+                    rf"table[x=year,y={low},col sep=comma] {{{csv_relative_path}}};",
+                    rf"\addplot[name path=privacyHigh{index},draw=none,forget plot] "
+                    rf"table[x=year,y={high},col sep=comma] {{{csv_relative_path}}};",
+                    rf"\addplot[draw=none,fill=lawtype{index},fill opacity=0.14,forget plot] "
+                    rf"fill between[of=privacyLow{index} and privacyHigh{index}];",
+                    rf"\addplot[color=lawtype{index},line width=1.05pt,mark=*,mark size=1.6pt] "
+                    rf"table[x=year,y={estimate},col sep=comma] {{{csv_relative_path}}};",
+                    rf"\addlegendentry{{{plots.tex_escape(displayed_label)} ($n={total}$)}}",
+                )
+            )
+        )
+
+    output_path = plots.OUTPUT_DIR / filename
+    content = rf"""% Generated by analysis/geographic_timeseries_pgfplots.py; do not edit by hand.
+\begingroup
+\definecolor{{lawtype1}}{{HTML}}{{{colors[0]}}}
+\definecolor{{lawtype2}}{{HTML}}{{{colors[1]}}}
+\begin{{tikzpicture}}
+\begin{{axis}}[
+  width={width},height={height},{scale_only_axis_option}
+  xmin={min(years) - 0.25:.2f},xmax={max(years) + 0.25:.2f},ymin=0,ymax={ceiling:.6f},
+  xtick={{{year_ticks}}},
+  ytick={{{tick_text}}},
+  xlabel={{Publication year}},
+  ylabel={{Imputed number of papers}},
+  axis line style={{draw=gray!35,line width=0.45pt}},
+  tick style={{draw=none}},
+  tick label style={{font={text_size},color=black!65}},
+  scaled ticks=false,
+  xticklabel style={{/pgf/number format/1000 sep={{}}}},
+  yticklabel style={{/pgf/number format/fixed,/pgf/number format/precision=0}},
+  label style={{font={text_size}}},
+  ymajorgrids=true,xmajorgrids=false,grid style={{draw=gray!24,line width=0.35pt}},
+  legend style={{draw=none,fill=none,font={text_size},at={{(0.01,0.98)}},anchor=north west}},
+  clip=false,
+]
+{chr(10).join(layers)}
+\end{{axis}}
+\end{{tikzpicture}}
+\endgroup
+"""
+    output_path.write_text(content, encoding="utf-8")
+    LOGGER.info("Wrote %s", output_path)
+    return output_path
+
+
+def write_two_series_proportion_tex(
+    *,
+    rows: list[dict[str, Any]],
+    labels: tuple[str, ...],
+    years: tuple[int, ...],
+    csv_path: Path,
+    column_names: tuple[tuple[str, str, str], ...],
+    filename: str,
+    colors: tuple[str, str] = PRIVACY_COLORS,
+) -> Path:
+    """Write a one-column comparison as shares of all conference papers."""
+    maximum = max(float(row["estimated_high_proportion_all_papers"]) for row in rows)
+    ceiling = math.ceil(maximum / 0.05) * 0.05
+    ticks = [index * 0.05 for index in range(round(ceiling / 0.05) + 1)]
+    tick_text = ",".join(f"{tick:.2f}" for tick in ticks)
+    csv_relative_path = csv_path.relative_to(source.REPO_ROOT).as_posix()
+
+    layers = []
+    for index, (label, names, color) in enumerate(
+        zip(labels, column_names, colors, strict=True), start=1
+    ):
+        estimate, low, high = names
+        layers.append(
+            "\n".join(
+                (
+                    rf"\addplot[name path=privacyLow{index},draw=none,forget plot] "
+                    rf"table[x=year,y={low},col sep=comma] {{{csv_relative_path}}};",
+                    rf"\addplot[name path=privacyHigh{index},draw=none,forget plot] "
+                    rf"table[x=year,y={high},col sep=comma] {{{csv_relative_path}}};",
+                    rf"\addplot[draw=none,fill=lawtype{index},fill opacity=0.14,forget plot] "
+                    rf"fill between[of=privacyLow{index} and privacyHigh{index}];",
+                    rf"\addplot[color=lawtype{index},line width=1.05pt,mark=*,mark size=1.6pt] "
+                    rf"table[x=year,y={estimate},col sep=comma] {{{csv_relative_path}}};",
+                    rf"\addlegendentry{{{plots.tex_escape(label)}}}",
+                )
+            )
+        )
+
+    output_path = plots.OUTPUT_DIR / filename
+    content = rf"""% Generated by analysis/geographic_timeseries_pgfplots.py; do not edit by hand.
+\begingroup
+\definecolor{{lawtype1}}{{HTML}}{{{colors[0]}}}
+\definecolor{{lawtype2}}{{HTML}}{{{colors[1]}}}
+\begin{{tikzpicture}}
+\begin{{axis}}[
+  width=\columnwidth,height=1.70in,
+  xmin={min(years) - 0.25:.2f},xmax={max(years) + 0.25:.2f},ymin=0,ymax={ceiling:.6f},
+  xtick={{2014,2017,2020,2023}},
+  ytick={{{tick_text}}},
+  xlabel={{Publication year}},
+  ylabel={{Share of all conference papers}},
+  axis line style={{draw=gray!35,line width=0.45pt}},
+  tick style={{draw=none}},
+  tick label style={{font=\footnotesize,color=black!65}},
+  scaled ticks=false,
+  xticklabel style={{/pgf/number format/1000 sep={{}}}},
+  yticklabel style={{/pgf/number format/fixed,/pgf/number format/precision=2,/pgf/number format/zerofill}},
+  label style={{font=\footnotesize}},
+  ymajorgrids=true,xmajorgrids=false,grid style={{draw=gray!24,line width=0.35pt}},
+  legend columns=2,
+  legend style={{draw=none,fill=none,font=\scriptsize,at={{(0.5,1.02)}},anchor=south,/tikz/every even column/.append style={{column sep=5pt}}}},
+  clip=false,
+]
+{chr(10).join(layers)}
+\end{{axis}}
+\end{{tikzpicture}}
+\endgroup
+"""
+    output_path.write_text(content, encoding="utf-8")
+    LOGGER.info("Wrote %s", output_path)
+    return output_path
+
+
+def generate_privacy_comparison(records: pd.DataFrame) -> None:
+    """Generate the privacy-law versus other-law comparison figure."""
+    rows, labels, years = geography.prepare_privacy_comparison(records)
+    law_engaged, all_papers = source.load_annual_populations(years)
+    expanded = source.expand_to_population(rows, law_engaged, all_papers)
+    totals = source.totals_for_labels(expanded, labels)
+    csv_path, column_names = plots.write_wide_csv(
+        expanded,
+        labels,
+        years,
+        "privacy_vs_other_laws_figure_pgfplots.csv",
+        value_field="estimated_papers",
+        low_field="estimated_low_papers",
+        high_field="estimated_high_papers",
+    )
+    write_two_series_count_tex(
+        rows=expanded,
+        labels=labels,
+        totals=totals,
+        years=years,
+        csv_path=csv_path,
+        column_names=column_names,
+        filename="privacy_vs_other_laws_over_time_pgfplots.tex",
+    )
+
+
+def generate_privacy_related_comparison(records: pd.DataFrame) -> None:
+    """Generate privacy-related versus other-law-engagement paper counts."""
+    rows, labels, years = geography.prepare_privacy_related_comparison(records)
+    law_engaged, all_papers = source.load_annual_populations(years)
+    expanded = source.expand_to_population(rows, law_engaged, all_papers)
+    totals = source.totals_for_labels(expanded, labels)
+    csv_path, column_names = plots.write_wide_csv(
+        expanded,
+        labels,
+        years,
+        "privacy_related_comparison_figure_pgfplots.csv",
+        value_field="estimated_papers",
+        low_field="estimated_low_papers",
+        high_field="estimated_high_papers",
+    )
+    write_two_series_count_tex(
+        rows=expanded,
+        labels=labels,
+        totals=totals,
+        years=years,
+        csv_path=csv_path,
+        column_names=column_names,
+        filename="privacy_related_comparison_over_time_pgfplots.tex",
+        width=r"\columnwidth",
+        height="1.70in",
+        scale_only_axis=False,
+        tick_years=(2014, 2017, 2020, 2023),
+        text_size=r"\footnotesize",
+    )
+
+
+def main() -> None:
+    logging.basicConfig(level=logging.INFO, format="%(levelname)s %(message)s")
+    plots.OUTPUT_DIR.mkdir(parents=True, exist_ok=True)
+
+    # Presentation-only abbreviations; workbook categories and counts are unchanged.
+    source.SHORT_TITLES.update(
+        {
+            "European Union": "EU",
+            "United Kingdom": "UK",
+            "ePrivacy Directive": "ePrivacy Directive",
+        }
+    )
+    records = source.load_records()
+    generate_dimension(
+        records,
+        dimension="jurisdiction",
+        column=geography.JURISDICTION_COLUMN,
+        csv_filename="jurisdictions_figure_pgfplots.csv",
+        tex_filename="jurisdictions_over_time_pgfplots.tex",
+    )
+    generate_dimension(
+        records,
+        dimension="specific_law",
+        column=geography.LAW_COLUMN,
+        csv_filename="specific_laws_figure_pgfplots.csv",
+        tex_filename="specific_laws_over_time_pgfplots.tex",
+    )
+    generate_privacy_comparison(records)
+    generate_privacy_related_comparison(records)
+
+
+if __name__ == "__main__":
+    main()
