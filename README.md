@@ -40,6 +40,7 @@ The dataset is provided in CSV format.
 - **`analysis/longitudinal_pgfplots.py`**: Generates PGFPlots sources and data for Figures 3, 5, E.1, and E.2, plus alternative share-based visualizations.
 - **`analysis/geographic_timeseries.py`**: Processes annotations on specific laws and jurisdictions and constructs privacy-related comparisons.
 - **`analysis/geographic_timeseries_pgfplots.py`**: Generates PGFPlots visualizations for laws, jurisdictions, and the privacy-related comparison in Figure 4.
+- **`legal_background_outcomes.ipynb`**: Jupyter notebook reproducing Table 1, comparing four legal-analysis outcomes across papers with and without identified author legal backgrounds. Calculates proportions and 95% Wilson confidence intervals and generates a LaTeX table.
 
 
 ## Notes
