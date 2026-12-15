@@ -8,7 +8,7 @@ We provide the dataset and annotations collected as part of our study examining 
 
 ### Datasets
 
-- **`S&P_All_Scoping.csv`**
+- **`all_papers_scoping.csv`**
   - List of all 5,487 papers initially reviewed. The dataset indicates whether each paper was determined to be within the study scope (771 papers) and whether it was selected for the broad review phase (250 papers) or the focused review phase (50 papers).
 
 - **`Broad250_Annotations.csv`**
@@ -25,12 +25,12 @@ We provide the dataset and annotations collected as part of our study examining 
 
 ### Analysis Scripts
 
-- **`analysis/conference_trends.py`**: Computes annual counts and proportions of law-engaged papers by venue and generates PGFPlots sources for Figures 1 and F.1.
-- **`analysis/longitudinal_data.py`**: Shared data preparation, category aggregation, population expansion, and confidence-interval calculations.
-- **`analysis/longitudinal_pgfplots.py`**: Generates PGFPlots sources and data for Figures 3, 5, E.1, and E.2, plus alternative share-based visualizations.
-- **`analysis/geographic_timeseries.py`**: Processes annotations on specific laws and jurisdictions and constructs privacy-related comparisons.
-- **`analysis/geographic_timeseries_pgfplots.py`**: Generates PGFPlots visualizations for laws, jurisdictions, and the privacy-related comparison in Figure 4.
-- **`legal_background_outcomes.ipynb`**: Jupyter notebook reproducing Table 1, comparing four legal-analysis outcomes across papers with and without identified author legal backgrounds. Calculates proportions and 95% Wilson confidence intervals and generates a LaTeX table.
+- **`Analysis/conference_trends.py`**: Computes annual counts and proportions of law-engaged papers by venue and generates PGFPlots sources for Figures 1 and F.1.
+- **`Analysis/longitudinal_data.py`**: Shared data preparation, category aggregation, population expansion, and confidence-interval calculations.
+- **`Analysis/longitudinal_pgfplots.py`**: Generates PGFPlots sources and data for Figures 3, 5, E.1, and E.2, plus alternative share-based visualizations.
+- **`Analysis/geographic_timeseries.py`**: Processes annotations on specific laws and jurisdictions and constructs privacy-related comparisons.
+- **`Analysis/geographic_timeseries_pgfplots.py`**: Generates PGFPlots visualizations for laws, jurisdictions, and the privacy-related comparison in Figure 4.
+- **`Analysis/legal_background_outcomes.ipynb`**: Jupyter notebook reproducing Table 1, comparing four legal-analysis outcomes across papers with and without identified author legal backgrounds. Calculates proportions and 95% Wilson confidence intervals and generates a LaTeX table.
 
 
 ## Notes
